@@ -1,0 +1,129 @@
+<template>
+  <style>
+    
+@font-face { font-family: "LessonHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "LessonSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "LessonSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+#root { position: absolute; inset: 0; overflow: hidden; background: #f3ead6; }
+.stage { position: absolute; inset: 0; }
+.page { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+svg text { font-family: "LessonHan", sans-serif; }
+.bubble {
+  position: absolute; background: #fffef8; border: 6px solid #111; border-radius: 48px;
+  padding: 16px 28px 14px; text-align: center; min-width: 280px;
+}
+.bubble .han { font-family: "LessonHan", sans-serif; font-size: 64px; color: #111; line-height: 1; }
+.bubble .py { font-family: "LessonSans", sans-serif; font-size: 28px; color: #333; margin-top: 6px; }
+.bubble .vi { font-family: "LessonSans", sans-serif; font-size: 28px; color: #1f6f8b; margin-top: 2px; }
+.bubble.shout { border-radius: 18px; background: #fff4c8; }
+.card {
+  position: absolute; background: #fffef8; border: 6px solid #111; padding: 18px 22px 16px; text-align: center;
+}
+.card .han { font-family: "LessonHan", sans-serif; font-size: 78px; color: #111; line-height: 1; }
+.card .py { font-family: "LessonSans", sans-serif; font-size: 30px; color: #333; margin-top: 8px; }
+.card .vi { font-family: "LessonSans", sans-serif; font-size: 30px; color: #1f6f8b; margin-top: 4px; }
+.caption {
+  position: absolute; left: 120px; width: 840px; text-align: center;
+  font-family: "LessonSans", sans-serif; font-size: 30px; color: #1b1b1b;
+  background: #fff8ee; border: 5px solid #111; padding: 10px 16px;
+}
+.burst-word {
+  position: absolute; font-family: "LessonHan", sans-serif; font-weight: 700;
+  font-size: 92px; color: #c0392b; text-align: center;
+}
+.choice {
+  position: absolute; width: 280px; background: #fffef8; border: 6px solid #111;
+  text-align: center; padding: 18px 10px;
+}
+.choice .han { font-family: "LessonHan", sans-serif; font-size: 84px; color: #111; }
+.choice .vi { font-family: "LessonSans", sans-serif; font-size: 28px; color: #1f6f8b; }
+
+  </style>
+  <div id="root" data-composition-id="s10" data-duration="4.2" data-width="1080" data-height="1920">
+    <div class="clip stage" data-start="0" data-duration="4.2" data-track-index="0">
+      <svg class="page" viewBox="0 0 1080 1920" width="1080" height="1920" data-layout-allow-overflow>
+
+    <defs>
+      <filter id="s10-ink" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="29" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="s10-inkb" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="36" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <clipPath id="s10-c1"><polygon points="34,46 1046,30 1054,900 26,922"/></clipPath>
+      <clipPath id="s10-c2"><polygon points="26,950 1054,928 1046,1886 34,1870"/></clipPath>
+      <clipPath id="s10-c3"><polygon points="0,0 1,0 1,1 0,1"/></clipPath>
+    </defs>
+    
+<rect width="1080" height="1920" fill="#f3ead6"/>
+<g id="s10-p1">
+<polygon points="34,46 1046,30 1054,900 26,922" fill="#fff8ee"/>
+<g clip-path="url(#s10-c1)"><rect x="0" y="0" width="1080" height="1920" fill="#fff8ee"/></g>
+<polygon points="34,46 1046,30 1054,900 26,922" fill="none" stroke="#111111" stroke-width="6" filter="url(#s10-ink)"/>
+</g>
+<g id="s10-p2">
+<polygon points="26,950 1054,928 1046,1886 34,1870" fill="#fff8ee"/>
+<g clip-path="url(#s10-c2)">
+    <rect x="0" y="0" width="1080" height="1920" fill="#e7c9a0"/>
+    <rect x="0" y="1080" width="1080" height="840" fill="#c9843e"/>
+    <path d="M0 1080 L1080 1080" stroke="#8a5424" stroke-width="10"/>
+    <ellipse cx="540" cy="1400" rx="470" ry="280" fill="#8a5424" opacity="0.18"/>
+    
+    <g id="s10-waiter" filter="url(#s10-ink)">
+      <ellipse cx="540" cy="1430" rx="70" ry="16" fill="#000" opacity="0.15"/>
+      <path d="M470 1270 Q540 1250 610 1270 L626 1410 Q540 1438 454 1410 Z" fill="#f4f0e6" stroke="#111111" stroke-width="6"/>
+      <path d="M512 1276 L540 1330 L568 1276" fill="#1c1c1c"/>
+      <rect x="524" y="1348" width="32" height="22" rx="3" fill="#c0392b" stroke="#111111" stroke-width="3"/>
+      <circle cx="540" cy="1220" r="52" fill="#f0c2a0" stroke="#111111" stroke-width="6"/>
+      <path d="M490 1208 Q500 1160 540 1156 Q582 1162 590 1210 Q560 1188 540 1188 Q518 1188 490 1208 Z" fill="#1c1a19" stroke="#111111" stroke-width="4"/>
+      <ellipse cx="522" cy="1222" rx="6" ry="8" fill="#111111"/>
+      <ellipse cx="558" cy="1222" rx="6" ry="8" fill="#111111"/>
+      <path d="M526 1248 Q540 1258 554 1248" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    
+    <g>
+      <ellipse cx="250" cy="1490" rx="78" ry="28" fill="#d9c7a4" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="250" cy="1480" rx="78" ry="28" fill="#fff8ee" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="222" cy="1472" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="248" cy="1472" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="274" cy="1472" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="222" cy="1490" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="248" cy="1490" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/>
+    </g>
+    
+    <g>
+      <ellipse cx="830" cy="1490" rx="78" ry="28" fill="#d9c7a4" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="830" cy="1480" rx="78" ry="28" fill="#fff8ee" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="802" cy="1472" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="828" cy="1472" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="854" cy="1472" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="802" cy="1490" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="828" cy="1490" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/>
+    </g>
+    </g>
+<polygon points="26,950 1054,928 1046,1886 34,1870" fill="none" stroke="#111111" stroke-width="6" filter="url(#s10-inkb)"/>
+</g>
+</svg>
+    <div class="card" id="s10-card" style="left:120px; top:300px; width:840px;">
+      <div class="han">买单</div>
+      <div class="py">mǎidān = mãi đơn</div>
+      <div class="vi">tính tiền</div>
+    </div>
+    <div class="card" id="s10-north" style="left:180px; top:560px; width:720px;">
+      <div class="han">结账</div>
+      <div class="py">jiézhàng</div>
+      <div class="vi">miền Bắc Trung Quốc cũng nói từ này</div>
+    </div>
+    <div class="caption" id="s10-cap" style="top:1500px;">买单 nghe gần như “mãi đơn”.</div>
+    
+    </div>
+  </div>
+  <script src="assets/gsap.min.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#s10-p1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 0.0);
+    tl.fromTo("#s10-p2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 0.04);
+    tl.fromTo("#s10-steam", { y: 8 }, { y: -16, duration: 0.4, yoyo: true, repeat: 10, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s10-card", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.26, ease: "power2.out" }, 0.15);
+    tl.fromTo("#s10-north", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.26, ease: "power2.out" }, 1.5);
+    tl.fromTo("#s10-cap", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.0);
+    
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s10"] = tl;
+  </script>
+</template>
