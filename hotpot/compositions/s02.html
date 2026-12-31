@@ -1,0 +1,182 @@
+<template>
+  <style>
+    
+@font-face { font-family: "LessonHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "LessonSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "LessonSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+#root { position: absolute; inset: 0; overflow: hidden; background: #f3ead6; }
+.stage { position: absolute; inset: 0; }
+.page { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+svg text { font-family: "LessonHan", sans-serif; }
+.bubble {
+  position: absolute; background: #fffef8; border: 6px solid #111; border-radius: 48px;
+  padding: 16px 28px 14px; text-align: center; min-width: 280px;
+}
+.bubble .han { font-family: "LessonHan", sans-serif; font-size: 64px; color: #111; line-height: 1; }
+.bubble .py { font-family: "LessonSans", sans-serif; font-size: 28px; color: #333; margin-top: 6px; }
+.bubble .vi { font-family: "LessonSans", sans-serif; font-size: 28px; color: #1f6f8b; margin-top: 2px; }
+.bubble.shout { border-radius: 18px; background: #fff4c8; }
+.card {
+  position: absolute; background: #fffef8; border: 6px solid #111; padding: 18px 22px 16px; text-align: center;
+}
+.card .han { font-family: "LessonHan", sans-serif; font-size: 78px; color: #111; line-height: 1; }
+.card .py { font-family: "LessonSans", sans-serif; font-size: 30px; color: #333; margin-top: 8px; }
+.card .vi { font-family: "LessonSans", sans-serif; font-size: 30px; color: #1f6f8b; margin-top: 4px; }
+.caption {
+  position: absolute; left: 120px; width: 840px; text-align: center;
+  font-family: "LessonSans", sans-serif; font-size: 30px; color: #1b1b1b;
+  background: #fff8ee; border: 5px solid #111; padding: 10px 16px;
+}
+.burst-word {
+  position: absolute; font-family: "LessonHan", sans-serif; font-weight: 700;
+  font-size: 92px; color: #c0392b; text-align: center;
+}
+.choice {
+  position: absolute; width: 280px; background: #fffef8; border: 6px solid #111;
+  text-align: center; padding: 18px 10px;
+}
+.choice .han { font-family: "LessonHan", sans-serif; font-size: 84px; color: #111; }
+.choice .vi { font-family: "LessonSans", sans-serif; font-size: 28px; color: #1f6f8b; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-duration="5.0" data-width="1080" data-height="1920">
+    <div class="clip stage" data-start="0" data-duration="5.0" data-track-index="0">
+      <svg class="page" viewBox="0 0 1080 1920" width="1080" height="1920" data-layout-allow-overflow>
+
+    <defs>
+      <filter id="s02-ink" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="5" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="s02-inkb" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="12" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <clipPath id="s02-c1"><polygon points="34,46 1046,30 1054,900 26,922"/></clipPath>
+      <clipPath id="s02-c2"><polygon points="26,950 1054,928 1046,1886 34,1870"/></clipPath>
+      <clipPath id="s02-c3"><polygon points="0,0 1,0 1,1 0,1"/></clipPath>
+    </defs>
+    
+<rect width="1080" height="1920" fill="#f3ead6"/>
+<g id="s02-p1">
+<polygon points="34,46 1046,30 1054,900 26,922" fill="#fff8ee"/>
+<g clip-path="url(#s02-c1)">
+    
+    <rect x="0" y="0" width="1080" height="1920" fill="#e7c9a0"/>
+    <rect x="0" y="300" width="1080" height="1620" fill="#c9843e"/>
+    <path d="M0 300 L1080 300" stroke="#8a5424" stroke-width="10"/>
+    <ellipse cx="540" cy="700" rx="470" ry="280" fill="#8a5424" opacity="0.18"/>
+    
+    
+    <g>
+      <ellipse cx="540" cy="658" rx="228" ry="128" fill="#8a5424"/>
+      <ellipse cx="540" cy="640" rx="210" ry="118" fill="#3a2a22" stroke="#111111" stroke-width="6"/>
+      <path d="M338 640 A202 110 0 0 1 540 530 L540 750 A202 110 0 0 1 338 640 Z" fill="#b42318"/>
+      <path d="M742 640 A202 110 0 0 0 540 530 L540 750 A202 110 0 0 0 742 640 Z" fill="#f0e0bc"/>
+      <path d="M540 528 L540 752" stroke="#111111" stroke-width="6"/>
+      <circle cx="470" cy="630" r="10" fill="#7a120c"/>
+      <circle cx="500" cy="662" r="8" fill="#8d1a12"/>
+      <circle cx="444" cy="658" r="7" fill="#6e100c"/>
+      <circle cx="598" cy="634" r="9" fill="#e8d7a8"/>
+      <circle cx="632" cy="660" r="7" fill="#efe4c4"/>
+      <ellipse cx="540" cy="640" rx="210" ry="118" fill="none" stroke="#111111" stroke-width="6"/>
+    </g>
+    
+    
+    <g id="s02-steam" filter="url(#s02-ink)" opacity="0.85">
+      <path d="M500 540 C488 500 520 470 504 430" fill="none" stroke="#f7f1e4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M548 534 C536 490 568 456 550 412" fill="none" stroke="#f7f1e4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M592 540 C580 504 610 474 594 436" fill="none" stroke="#efe6d4" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    
+    
+    <g>
+      <ellipse cx="230" cy="790" rx="78" ry="28" fill="#d9c7a4" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="230" cy="780" rx="78" ry="28" fill="#fff8ee" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="202" cy="772" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="228" cy="772" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="254" cy="772" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="202" cy="790" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/><ellipse cx="228" cy="790" rx="16" ry="10" fill="#d97878" stroke="#111111" stroke-width="3"/>
+    </g>
+    
+    
+    <g>
+      <ellipse cx="850" cy="790" rx="78" ry="28" fill="#d9c7a4" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="850" cy="780" rx="78" ry="28" fill="#fff8ee" stroke="#111111" stroke-width="5"/>
+      <ellipse cx="822" cy="772" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="848" cy="772" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="874" cy="772" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="822" cy="790" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/><ellipse cx="848" cy="790" rx="16" ry="10" fill="#2f7d4a" stroke="#111111" stroke-width="3"/>
+    </g>
+    
+    
+    </g>
+<polygon points="34,46 1046,30 1054,900 26,922" fill="none" stroke="#111111" stroke-width="6" filter="url(#s02-ink)"/>
+</g>
+<g id="s02-p2">
+<polygon points="26,950 1054,928 1046,1886 34,1870" fill="#fff8ee"/>
+<g clip-path="url(#s02-c2)">
+            
+    <rect x="0" y="0" width="1080" height="1920" fill="#e7c9a0"/>
+    <rect x="0" y="1080" width="1080" height="840" fill="#c9843e"/>
+    <path d="M0 1080 L1080 1080" stroke="#8a5424" stroke-width="10"/>
+    <ellipse cx="540" cy="1360" rx="470" ry="280" fill="#8a5424" opacity="0.18"/>
+    
+            
+    <g>
+      <ellipse cx="540" cy="1238" rx="238" ry="133" fill="#8a5424"/>
+      <ellipse cx="540" cy="1220" rx="220" ry="123" fill="#3a2a22" stroke="#111111" stroke-width="6"/>
+      <path d="M328 1220 A212 115 0 0 1 540 1105 L540 1335 A212 115 0 0 1 328 1220 Z" fill="#b42318"/>
+      <path d="M752 1220 A212 115 0 0 0 540 1105 L540 1335 A212 115 0 0 0 752 1220 Z" fill="#f0e0bc"/>
+      <path d="M540 1103 L540 1337" stroke="#111111" stroke-width="6"/>
+      <circle cx="470" cy="1210" r="10" fill="#7a120c"/>
+      <circle cx="500" cy="1242" r="8" fill="#8d1a12"/>
+      <circle cx="444" cy="1238" r="7" fill="#6e100c"/>
+      <circle cx="598" cy="1214" r="9" fill="#e8d7a8"/>
+      <circle cx="632" cy="1240" r="7" fill="#efe4c4"/>
+      <ellipse cx="540" cy="1220" rx="220" ry="123" fill="none" stroke="#111111" stroke-width="6"/>
+    </g>
+    
+            
+    <g id="s02b-steam" filter="url(#s02b-ink)" opacity="0.85">
+      <path d="M500 1120 C488 1080 520 1050 504 1010" fill="none" stroke="#f7f1e4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M548 1114 C536 1070 568 1036 550 992" fill="none" stroke="#f7f1e4" stroke-width="8" stroke-linecap="round"/>
+      <path d="M592 1120 C580 1084 610 1054 594 1016" fill="none" stroke="#efe6d4" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    
+            
+    <g id="s02-hands" filter="url(#s02-ink)">
+      <path d="M150 1920 L210 1540 Q250 1460 330 1450 L390 1540 Q300 1640 286 1920 Z" fill="#1f6f8b" stroke="#111111" stroke-width="6"/>
+      <path d="M930 1920 L870 1540 Q830 1460 750 1450 L690 1540 Q780 1640 794 1920 Z" fill="#1f6f8b" stroke="#111111" stroke-width="6"/>
+      <path d="M250 1508 Q300 1458 360 1490 Q390 1548 340 1588 Q280 1600 250 1550 Z" fill="#f0c2a0" stroke="#111111" stroke-width="6"/>
+      <path d="M830 1508 Q780 1458 720 1490 Q690 1548 740 1588 Q800 1600 830 1550 Z" fill="#f0c2a0" stroke="#111111" stroke-width="6"/>
+      <path d="M318 1496 L470 1188" stroke="#5a3a22" stroke-width="10" stroke-linecap="round"/>
+      <path d="M338 1508 L500 1204" stroke="#6b4528" stroke-width="10" stroke-linecap="round"/>
+      <path d="M762 1496 L610 1188" stroke="#5a3a22" stroke-width="10" stroke-linecap="round"/>
+      <path d="M742 1508 L580 1204" stroke="#6b4528" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    
+            </g>
+<polygon points="26,950 1054,928 1046,1886 34,1870" fill="none" stroke="#111111" stroke-width="6" filter="url(#s02-inkb)"/>
+</g>
+</svg>
+    <div class="card" id="s02-card" style="left:170px; top:300px; width:740px;">
+      <div class="han">鸳鸯锅</div>
+      <div class="py">yuānyāng guō</div>
+      <div class="vi">lẩu uyên ương</div>
+    </div>
+    <div class="burst-word" id="s02-la" style="left:250px; top:1400px; width:120px; color:#111; font-size:52px;">辣</div>
+    <div class="burst-word" id="s02-qing" style="left:710px; top:1400px; width:120px; color:#111; font-size:52px;">清</div>
+    <div class="caption" id="s02-cap" style="top:1720px;">Nồi chia đôi: một bên cay, một bên thanh.</div>
+    
+    </div>
+  </div>
+  <script src="assets/gsap.min.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#s02-p1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 0.0);
+    tl.fromTo("#s02-p2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 0.04);
+    tl.fromTo("#s02-steam", { y: 8 }, { y: -16, duration: 0.4, yoyo: true, repeat: 12, ease: "sine.inOut" }, 0);
+    tl.fromTo("#s02-hands", { y: 30 }, { y: -8, duration: 0.5, ease: "power2.out" }, 0.2);
+    tl.fromTo("#s02-card", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 0.7);
+    tl.fromTo("#s02-cap", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.1);
+    
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s02"] = tl;
+  </script>
+</template>

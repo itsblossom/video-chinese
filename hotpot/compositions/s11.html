@@ -1,0 +1,113 @@
+<template>
+  <style>
+    
+@font-face { font-family: "LessonHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
+@font-face { font-family: "LessonSans"; src: url("assets/fonts/NotoSans-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "LessonSans"; src: url("assets/fonts/NotoSans-Bold.ttf"); font-weight: 700; }
+#root { position: absolute; inset: 0; overflow: hidden; background: #f3ead6; }
+.stage { position: absolute; inset: 0; }
+.page { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+svg text { font-family: "LessonHan", sans-serif; }
+.bubble {
+  position: absolute; background: #fffef8; border: 6px solid #111; border-radius: 48px;
+  padding: 16px 28px 14px; text-align: center; min-width: 280px;
+}
+.bubble .han { font-family: "LessonHan", sans-serif; font-size: 64px; color: #111; line-height: 1; }
+.bubble .py { font-family: "LessonSans", sans-serif; font-size: 28px; color: #333; margin-top: 6px; }
+.bubble .vi { font-family: "LessonSans", sans-serif; font-size: 28px; color: #1f6f8b; margin-top: 2px; }
+.bubble.shout { border-radius: 18px; background: #fff4c8; }
+.card {
+  position: absolute; background: #fffef8; border: 6px solid #111; padding: 18px 22px 16px; text-align: center;
+}
+.card .han { font-family: "LessonHan", sans-serif; font-size: 78px; color: #111; line-height: 1; }
+.card .py { font-family: "LessonSans", sans-serif; font-size: 30px; color: #333; margin-top: 8px; }
+.card .vi { font-family: "LessonSans", sans-serif; font-size: 30px; color: #1f6f8b; margin-top: 4px; }
+.caption {
+  position: absolute; left: 120px; width: 840px; text-align: center;
+  font-family: "LessonSans", sans-serif; font-size: 30px; color: #1b1b1b;
+  background: #fff8ee; border: 5px solid #111; padding: 10px 16px;
+}
+.burst-word {
+  position: absolute; font-family: "LessonHan", sans-serif; font-weight: 700;
+  font-size: 92px; color: #c0392b; text-align: center;
+}
+.choice {
+  position: absolute; width: 280px; background: #fffef8; border: 6px solid #111;
+  text-align: center; padding: 18px 10px;
+}
+.choice .han { font-family: "LessonHan", sans-serif; font-size: 84px; color: #111; }
+.choice .vi { font-family: "LessonSans", sans-serif; font-size: 28px; color: #1f6f8b; }
+
+  </style>
+  <div id="root" data-composition-id="s11" data-duration="3.6" data-width="1080" data-height="1920">
+    <div class="clip stage" data-start="0" data-duration="3.6" data-track-index="0">
+      <svg class="page" viewBox="0 0 1080 1920" width="1080" height="1920" data-layout-allow-overflow>
+
+    <defs>
+      <filter id="s11-ink" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="32" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <filter id="s11-inkb" x="-6%" y="-6%" width="112%" height="112%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" seed="39" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <clipPath id="s11-c1"><polygon points="34,46 1046,30 1054,900 26,922"/></clipPath>
+      <clipPath id="s11-c2"><polygon points="26,950 1054,928 1046,1886 34,1870"/></clipPath>
+      <clipPath id="s11-c3"><polygon points="0,0 1,0 1,1 0,1"/></clipPath>
+    </defs>
+    
+<rect width="1080" height="1920" fill="#f3ead6"/>
+<g id="s11-p1">
+<polygon points="34,46 1046,30 1054,900 26,922" fill="#fff8ee"/>
+<g clip-path="url(#s11-c1)"><rect x="0" y="0" width="1080" height="1920" fill="#f7d7d0"/></g>
+<polygon points="34,46 1046,30 1054,900 26,922" fill="none" stroke="#111111" stroke-width="6" filter="url(#s11-ink)"/>
+</g>
+<g id="s11-p2">
+<polygon points="26,950 1054,928 1046,1886 34,1870" fill="#fff8ee"/>
+<g clip-path="url(#s11-c2)"><rect x="0" y="0" width="1080" height="1920" fill="#d7eadc"/>
+    <g id="s11-waiter" filter="url(#s11-ink)">
+      <ellipse cx="540" cy="1430" rx="70" ry="16" fill="#000" opacity="0.15"/>
+      <path d="M470 1270 Q540 1250 610 1270 L626 1410 Q540 1438 454 1410 Z" fill="#f4f0e6" stroke="#111111" stroke-width="6"/>
+      <path d="M512 1276 L540 1330 L568 1276" fill="#1c1c1c"/>
+      <rect x="524" y="1348" width="32" height="22" rx="3" fill="#c0392b" stroke="#111111" stroke-width="3"/>
+      <circle cx="540" cy="1220" r="52" fill="#f0c2a0" stroke="#111111" stroke-width="6"/>
+      <path d="M490 1208 Q500 1160 540 1156 Q582 1162 590 1210 Q560 1188 540 1188 Q518 1188 490 1208 Z" fill="#1c1a19" stroke="#111111" stroke-width="4"/>
+      <ellipse cx="522" cy="1222" rx="6" ry="8" fill="#111111"/>
+      <ellipse cx="558" cy="1222" rx="6" ry="8" fill="#111111"/>
+      <path d="M526 1248 Q540 1258 554 1248" fill="none" stroke="#111111" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    </g>
+<polygon points="26,950 1054,928 1046,1886 34,1870" fill="none" stroke="#111111" stroke-width="6" filter="url(#s11-inkb)"/>
+</g>
+</svg>
+    <div class="card" id="s11-buy" style="left:140px; top:300px; width:340px;">
+      <div class="han">买</div>
+      <div class="py">mǎi</div>
+      <div class="vi">mua</div>
+    </div>
+    <div class="burst-word" id="s11-neq" style="left:470px; top:340px; width:140px; color:#111;">≠</div>
+    <div class="card" id="s11-sell" style="left:600px; top:300px; width:340px;">
+      <div class="han">卖</div>
+      <div class="py">mài</div>
+      <div class="vi">bán</div>
+    </div>
+    <div class="caption" id="s11-cap" style="top:1500px;">买 là mua. 卖 là bán. Thanh khác nhau.</div>
+    
+    </div>
+  </div>
+  <script src="assets/gsap.min.js"></script>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#s11-p1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 0.0);
+    tl.fromTo("#s11-p2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.28, ease: "power2.out" }, 0.04);
+    tl.fromTo("#s11-buy", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.24, ease: "power2.out" }, 0.15);
+    tl.fromTo("#s11-neq", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.2, ease: "back.out(1.8)" }, 0.4);
+    tl.fromTo("#s11-sell", { opacity: 0, x: 24 }, { opacity: 1, x: 0, duration: 0.24, ease: "power2.out" }, 0.55);
+    tl.fromTo("#s11-cap", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 1.0);
+    
+    window.__timelines = window.__timelines || {};
+    window.__timelines["s11"] = tl;
+  </script>
+</template>
