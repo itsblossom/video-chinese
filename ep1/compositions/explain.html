@@ -1,54 +1,203 @@
 <template>
   <style>
+    
     @font-face { font-family: "StoryHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
     @font-face { font-family: "StorySans"; src: url("assets/fonts/NotoSans-Regular.ttf"); }
+
+    
     #root { position: absolute; inset: 0; overflow: hidden; }
-    #explain-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
-    #explain-grandma { position: absolute; left: 80px; top: 700px; width: 340px; height: 642px; }
-    #explain-minh { position: absolute; left: 640px; top: 750px; width: 290px; height: 548px; }
-    #explain-fu { position: absolute; left: 450px; top: 610px; width: 180px; height: 180px; }
-    #explain-paper { position: absolute; inset: 0; background: #c62828; border: 8px solid #e8c36a; transform: rotate(45deg); }
-    #explain-char {
-      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-      font-family: "StoryHan", sans-serif; font-size: 92px; color: #f6d98a;
-    }
-    #explain-card {
-      position: absolute; left: 150px; top: 320px; width: 780px;
+    .bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .rig { position: absolute; width: 280px; height: 520px; }
+    .rig svg { width: 100%; height: 100%; overflow: visible; display: block; }
+    .card {
+      position: absolute; left: 150px; top: 300px; width: 780px;
       background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
-      text-align: center; padding: 16px 20px 20px;
+      text-align: center; padding: 16px 20px 18px;
     }
-    #explain-han { font-family: "StoryHan", sans-serif; font-size: 88px; color: #8e2438; line-height: 1; }
-    #explain-py { font-family: "StorySans", sans-serif; font-size: 36px; color: #3a2416; margin-top: 6px; }
-    #explain-vi { font-family: "StorySans", sans-serif; font-size: 34px; color: #1f7a8c; margin-top: 4px; }
-    #explain-cap {
-      position: absolute; left: 150px; top: 1088px; width: 620px;
-      background: rgba(28, 18, 12, 0.78); color: #fff8ee; border-radius: 22px;
+    .han { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
+    .py { font-family: "StorySans", sans-serif; font-size: 34px; color: #3a2416; margin-top: 6px; }
+    .vi { font-family: "StorySans", sans-serif; font-size: 32px; color: #1f7a8c; margin-top: 4px; }
+    .cap {
+      position: absolute; left: 140px; top: 1508px; width: 800px;
+      background: rgba(28, 18, 12, 0.82); color: #fff8ee; border-radius: 22px;
       font-family: "StorySans", sans-serif; font-size: 30px; line-height: 1.35;
-      text-align: center; padding: 16px 22px;
+      text-align: center; padding: 14px 20px;
     }
+    .fu { position: absolute; left: 450px; top: 620px; width: 170px; height: 170px; }
+    .fu-paper { position: absolute; inset: 0; background: #c62828; border: 8px solid #e8c36a; }
+    .fu-char {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-family: "StoryHan", sans-serif; font-size: 86px; color: #f6d98a;
+    }
+
+    
+    #explain-grandma { left: 90px; top: 800px; }
+    #explain-minh { left: 660px; top: 820px; }
+    
   </style>
   <div id="root" data-composition-id="explain" data-width="1080" data-height="1920">
-    <img id="explain-bg" src="assets/art/room.svg" alt="" />
-    <div id="explain-fu">
-      <div id="explain-paper"></div>
-      <div id="explain-char">福</div>
+    
+    <img class="bg" src="assets/art/room.svg" alt="" />
+    
+    <div class="fu" id="explain-fu" style="transform: none;">
+      <div class="fu-paper" id="explain-fu-paper" style="transform: rotate(45deg);"></div>
+      <div class="fu-char">福</div>
     </div>
-    <img id="explain-grandma" src="assets/art/grandma.svg" alt="" />
-    <img id="explain-minh" src="assets/art/minh.svg" alt="" />
-    <div id="explain-card" class="clip" data-start="2.1" data-duration="5.2" data-track-index="1">
-      <div id="explain-han">福</div>
-      <div id="explain-py">fú</div>
-      <div id="explain-vi">phúc</div>
+    
+    <div class="rig" id="explain-grandma">
+      <svg viewBox="0 0 280 520" aria-hidden="true">
+        <ellipse cx="140" cy="500" rx="70" ry="12" fill="#000" opacity="0.16"/>
+        <g id="explain-g-leg-l"><rect x="98" y="360" width="32" height="112" rx="14" fill="#2A2422"/><ellipse cx="114" cy="478" rx="26" ry="11" fill="#3D2A22"/></g>
+        <g id="explain-g-leg-r"><rect x="150" y="360" width="32" height="112" rx="14" fill="#2A2422"/><ellipse cx="166" cy="478" rx="26" ry="11" fill="#3D2A22"/></g>
+        <g id="explain-g-body">
+          <path d="M72 210 C72 186 92 170 140 170 C188 170 208 186 208 210 L222 362 C222 384 194 398 140 398 C86 398 58 384 58 362 Z" fill="#8E2438" stroke="#4A1520" stroke-width="5"/>
+          <path d="M140 176 L140 386" stroke="#6E1B2C" stroke-width="4"/>
+          <circle cx="140" cy="214" r="6" fill="#E8C36A"/>
+          <circle cx="140" cy="252" r="6" fill="#E8C36A"/>
+          <circle cx="140" cy="290" r="6" fill="#E8C36A"/>
+          <circle cx="140" cy="328" r="6" fill="#E8C36A"/>
+        </g>
+        <g id="explain-g-arm-l">
+          <path d="M78 224 C48 258 44 304 64 334" fill="none" stroke="#8E2438" stroke-width="26" stroke-linecap="round"/>
+          <circle cx="66" cy="340" r="15" fill="#F0C7A4" stroke="#4A1520" stroke-width="3"/>
+        </g>
+        <g id="explain-g-arm-r">
+          <path d="M202 224 C232 258 236 304 216 334" fill="none" stroke="#8E2438" stroke-width="26" stroke-linecap="round"/>
+          <circle cx="214" cy="340" r="15" fill="#F0C7A4" stroke="#4A1520" stroke-width="3"/>
+        </g>
+        <g id="explain-g-head">
+          <rect x="122" y="148" width="36" height="28" rx="10" fill="#F0C7A4"/>
+          <circle cx="140" cy="104" r="60" fill="#F0C7A4" stroke="#4A1520" stroke-width="5"/>
+          <path d="M82 100 C86 50 118 34 140 34 C164 34 196 52 198 100 C188 76 164 68 140 68 C116 68 94 78 82 100 Z" fill="#C9C4BE" stroke="#4A1520" stroke-width="4"/>
+          <circle cx="140" cy="36" r="22" fill="#C9C4BE" stroke="#4A1520" stroke-width="4"/>
+          <path d="M86 110 C76 132 82 154 96 162" fill="none" stroke="#C9C4BE" stroke-width="12" stroke-linecap="round"/>
+          <path d="M194 110 C204 132 198 154 184 162" fill="none" stroke="#C9C4BE" stroke-width="12" stroke-linecap="round"/>
+          <ellipse cx="118" cy="108" rx="7" ry="9" fill="#2A2422"/>
+          <ellipse cx="162" cy="108" rx="7" ry="9" fill="#2A2422"/>
+          <circle cx="120" cy="105" r="2.4" fill="#fff"/>
+          <circle cx="164" cy="105" r="2.4" fill="#fff"/>
+          <g id="explain-g-lids">
+            <rect x="108" y="98" width="20" height="16" rx="6" fill="#F0C7A4"/>
+            <rect x="152" y="98" width="20" height="16" rx="6" fill="#F0C7A4"/>
+          </g>
+          <path id="explain-g-smile" d="M128 132 Q140 142 152 132" fill="none" stroke="#8E2438" stroke-width="4" stroke-linecap="round"/>
+          <ellipse id="explain-g-talk" cx="140" cy="136" rx="8" ry="6" fill="#8E2438"/>
+          <ellipse cx="106" cy="124" rx="9" ry="5" fill="#E39A8A" opacity="0.7"/>
+          <ellipse cx="174" cy="124" rx="9" ry="5" fill="#E39A8A" opacity="0.7"/>
+        </g>
+      </svg>
     </div>
-    <div id="explain-cap" class="clip" data-start="2.15" data-duration="5.2" data-track-index="2">福 nghĩa là phúc. Ngày Tết, người ta dán chữ này ngược.</div>
+    
+    <div class="rig" id="explain-minh">
+      <svg viewBox="0 0 280 520" aria-hidden="true">
+        <ellipse cx="140" cy="500" rx="66" ry="12" fill="#000" opacity="0.16"/>
+        <g id="explain-m-leg-l"><rect x="100" y="358" width="30" height="114" rx="13" fill="#243656"/><ellipse cx="115" cy="478" rx="24" ry="10" fill="#6B4226"/></g>
+        <g id="explain-m-leg-r"><rect x="150" y="358" width="30" height="114" rx="13" fill="#243656"/><ellipse cx="165" cy="478" rx="24" ry="10" fill="#6B4226"/></g>
+        <g id="explain-m-body">
+          <path d="M76 216 C76 190 96 176 140 176 C184 176 204 190 204 216 L216 360 C216 380 190 392 140 392 C90 392 64 380 64 360 Z" fill="#1F7A8C" stroke="#123E48" stroke-width="5"/>
+          <path d="M140 182 L140 378" stroke="#176575" stroke-width="3"/>
+          <path d="M104 168 C118 192 162 192 176 168 C166 200 114 200 104 168 Z" fill="#F3E2C4" stroke="#123E48" stroke-width="3"/>
+          <path d="M132 192 L122 246" stroke="#F3E2C4" stroke-width="14" stroke-linecap="round"/>
+        </g>
+        <g id="explain-m-arm-l">
+          <path d="M80 228 C50 262 48 306 68 334" fill="none" stroke="#1F7A8C" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="70" cy="340" r="14" fill="#E8B892" stroke="#123E48" stroke-width="3"/>
+        </g>
+        <g id="explain-m-arm-r">
+          <path d="M200 228 C230 262 232 306 212 334" fill="none" stroke="#1F7A8C" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="210" cy="340" r="14" fill="#E8B892" stroke="#123E48" stroke-width="3"/>
+        </g>
+        <g id="explain-m-head">
+          <rect x="124" y="154" width="32" height="26" rx="10" fill="#E8B892"/>
+          <circle cx="140" cy="110" r="56" fill="#E8B892" stroke="#123E48" stroke-width="5"/>
+          <path d="M86 112 C90 58 116 44 140 44 C166 44 194 60 196 112 C184 84 164 76 140 76 C116 76 98 86 86 112 Z" fill="#1C1A19" stroke="#123E48" stroke-width="4"/>
+          <ellipse cx="120" cy="114" rx="7" ry="9" fill="#1C1A19"/>
+          <ellipse cx="160" cy="114" rx="7" ry="9" fill="#1C1A19"/>
+          <circle cx="122" cy="111" r="2.3" fill="#fff"/>
+          <circle cx="162" cy="111" r="2.3" fill="#fff"/>
+          <g id="explain-m-lids">
+            <rect x="110" y="104" width="20" height="16" rx="6" fill="#E8B892"/>
+            <rect x="150" y="104" width="20" height="16" rx="6" fill="#E8B892"/>
+          </g>
+          <path id="explain-m-smile" d="M128 138 Q140 148 152 138" fill="none" stroke="#8A4B3A" stroke-width="4" stroke-linecap="round"/>
+          <ellipse id="explain-m-talk" cx="140" cy="142" rx="8" ry="6" fill="#8A4B3A"/>
+          <ellipse cx="108" cy="130" rx="8" ry="5" fill="#E39A8A" opacity="0.65"/>
+          <ellipse cx="172" cy="130" rx="8" ry="5" fill="#E39A8A" opacity="0.65"/>
+        </g>
+      </svg>
+    </div>
+    <div class="card" id="explain-card">
+      <div class="han">福</div>
+      <div class="py">fú</div>
+      <div class="vi">phúc</div>
+    </div>
+    <div class="cap" id="explain-cap">福 nghĩa là phúc. Ngày Tết, người ta dán chữ này ngược.</div>
+    
   </div>
   <script>
+    
+    function origins(p) {
+      const set = (id, vars) => { if (document.querySelector(id)) gsap.set(id, vars); };
+      set("#" + p + "-g-arm-l", { svgOrigin: "78 224" });
+      set("#" + p + "-g-arm-r", { svgOrigin: "202 224" });
+      set("#" + p + "-g-head", { svgOrigin: "140 160" });
+      set("#" + p + "-g-leg-l", { svgOrigin: "114 360" });
+      set("#" + p + "-g-leg-r", { svgOrigin: "166 360" });
+      set("#" + p + "-g-lids", { svgOrigin: "140 106", scaleY: 0 });
+      set("#" + p + "-g-talk", { opacity: 0 });
+      set("#" + p + "-m-arm-l", { svgOrigin: "80 228" });
+      set("#" + p + "-m-arm-r", { svgOrigin: "200 228" });
+      set("#" + p + "-m-head", { svgOrigin: "140 166" });
+      set("#" + p + "-m-leg-l", { svgOrigin: "115 358" });
+      set("#" + p + "-m-leg-r", { svgOrigin: "165 358" });
+      set("#" + p + "-m-lids", { svgOrigin: "140 112", scaleY: 0 });
+      set("#" + p + "-m-talk", { opacity: 0 });
+    }
+    function blink(tl, id, at) {
+      tl.fromTo(id, { scaleY: 0 }, { scaleY: 1, duration: 0.06, ease: "none", immediateRender: false }, at);
+      tl.to(id, { scaleY: 0, duration: 0.06, ease: "none" }, at + 0.08);
+    }
+    function talk(tl, smile, mouth, start, dur) {
+      tl.to(smile, { opacity: 0, duration: 0.08 }, start);
+      const beats = Math.max(2, Math.floor(dur / 0.16));
+      for (let i = 0; i < beats; i++) {
+        const t = start + i * 0.16;
+        tl.fromTo(mouth, { opacity: 0.15, scaleY: 0.4 }, { opacity: 1, scaleY: 1, duration: 0.07, ease: "none", immediateRender: false }, t);
+        tl.to(mouth, { opacity: 0.2, scaleY: 0.45, duration: 0.07, ease: "none" }, t + 0.08);
+      }
+      tl.to(mouth, { opacity: 0, duration: 0.08 }, start + dur);
+      tl.to(smile, { opacity: 1, duration: 0.1 }, start + dur);
+    }
+    function walkLegs(tl, p, who, start, cycles) {
+      const a = who === "g" ? "g" : "m";
+      for (let i = 0; i < cycles; i++) {
+        const t = start + i * 0.28;
+        tl.fromTo("#" + p + "-" + a + "-leg-l", { rotation: -10 }, { rotation: 12, duration: 0.14, ease: "sine.inOut", immediateRender: false }, t);
+        tl.fromTo("#" + p + "-" + a + "-leg-r", { rotation: 12 }, { rotation: -10, duration: 0.14, ease: "sine.inOut", immediateRender: false }, t);
+        tl.to("#" + p + "-" + a + "-leg-l", { rotation: -10, duration: 0.14, ease: "sine.inOut" }, t + 0.14);
+        tl.to("#" + p + "-" + a + "-leg-r", { rotation: 12, duration: 0.14, ease: "sine.inOut" }, t + 0.14);
+      }
+      tl.to(["#" + p + "-" + a + "-leg-l", "#" + p + "-" + a + "-leg-r"], { rotation: 0, duration: 0.12 }, start + cycles * 0.28);
+    }
+
+    
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#explain-grandma", { x: -24 }, { x: 18, duration: 0.45, ease: "power2.out" }, 0.2);
-    tl.fromTo("#explain-grandma", { rotation: 0 }, { rotation: -4, duration: 0.18, ease: "power2.inOut", yoyo: true, repeat: 3 }, 0.7);
-    tl.fromTo("#explain-card", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.32, ease: "back.out(1.4)" }, 2.1);
-    tl.fromTo("#explain-cap", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 2.15);
-    tl.fromTo("#explain-minh", { y: 0 }, { y: -7, duration: 0.8, ease: "sine.inOut", yoyo: true, repeat: 5 }, 2.4);
+    origins("explain");
+    gsap.set("#explain-fu-paper", { rotation: 45 });
+    tl.fromTo("#explain-grandma", { x: 0 }, { x: 28, duration: 0.4, ease: "power2.out" }, 0.1);
+    tl.fromTo("#explain-g-head", { rotation: 0 }, { rotation: -10, duration: 0.16, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.35);
+    talk(tl, "#explain-g-smile", "#explain-g-talk", 0.15, 1.7);
+    tl.fromTo("#explain-g-arm-r", { rotation: 0 }, { rotation: -115, duration: 0.4, ease: "power2.out" }, 0.7);
+    tl.fromTo("#explain-m-head", { rotation: 0 }, { rotation: 10, duration: 0.35, ease: "power2.out" }, 0.8);
+    blink(tl, "#explain-m-lids", 1.5);
+    blink(tl, "#explain-g-lids", 2.6);
+    blink(tl, "#explain-m-lids", 4.2);
+    tl.fromTo("#explain-m-head", { rotation: 10 }, { rotation: 4, duration: 0.4, ease: "sine.inOut" }, 4.6);
+    blink(tl, "#explain-g-lids", 6.2);
+    tl.fromTo("#explain-card", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 2.1);
+    tl.fromTo("#explain-cap", { opacity: 0 }, { opacity: 1, duration: 0.22 }, 2.15);
+    tl.to("#explain-g-arm-r", { rotation: -125, duration: 0.25 }, 2.4);
     window.__timelines["explain"] = tl;
+    
   </script>
 </template>

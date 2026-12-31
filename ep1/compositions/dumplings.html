@@ -1,83 +1,221 @@
 <template>
   <style>
+    
     @font-face { font-family: "StoryHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
     @font-face { font-family: "StorySans"; src: url("assets/fonts/NotoSans-Regular.ttf"); }
+
+    
     #root { position: absolute; inset: 0; overflow: hidden; }
-    #dump-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
-    #dump-grandma { position: absolute; left: 70px; top: 700px; width: 330px; height: 623px; }
-    #dump-minh { position: absolute; left: 660px; top: 730px; width: 290px; height: 548px; }
-    #dump-fu { position: absolute; left: 450px; top: 610px; width: 180px; height: 180px; transform: rotate(180deg); }
-    #dump-paper { position: absolute; inset: 0; background: #c62828; border: 8px solid #e8c36a; transform: rotate(45deg); }
-    #dump-char {
+    .bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .rig { position: absolute; width: 280px; height: 520px; }
+    .rig svg { width: 100%; height: 100%; overflow: visible; display: block; }
+    .card {
+      position: absolute; left: 150px; top: 300px; width: 780px;
+      background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
+      text-align: center; padding: 16px 20px 18px;
+    }
+    .han { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
+    .py { font-family: "StorySans", sans-serif; font-size: 34px; color: #3a2416; margin-top: 6px; }
+    .vi { font-family: "StorySans", sans-serif; font-size: 32px; color: #1f7a8c; margin-top: 4px; }
+    .cap {
+      position: absolute; left: 140px; top: 1508px; width: 800px;
+      background: rgba(28, 18, 12, 0.82); color: #fff8ee; border-radius: 22px;
+      font-family: "StorySans", sans-serif; font-size: 30px; line-height: 1.35;
+      text-align: center; padding: 14px 20px;
+    }
+    .fu { position: absolute; left: 450px; top: 620px; width: 170px; height: 170px; }
+    .fu-paper { position: absolute; inset: 0; background: #c62828; border: 8px solid #e8c36a; }
+    .fu-char {
       position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
-      font-family: "StoryHan", sans-serif; font-size: 92px; color: #f6d98a;
+      font-family: "StoryHan", sans-serif; font-size: 86px; color: #f6d98a;
     }
+
+    
+    #dumplings-grandma { left: 80px; top: 800px; }
+    #dumplings-minh { left: 680px; top: 820px; }
     #dump-steam { position: absolute; left: 600px; top: 1120px; width: 80px; height: 70px; }
-    #dump-steam span { position: absolute; width: 14px; height: 28px; border-radius: 10px; background: rgba(255,255,255,0.7); }
-    #dump-card {
-      position: absolute; left: 150px; top: 320px; width: 780px;
-      background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
-      text-align: center; padding: 16px 20px 20px;
-    }
-    #dump-han { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
-    #dump-py { font-family: "StorySans", sans-serif; font-size: 36px; color: #3a2416; margin-top: 6px; }
-    #dump-vi { font-family: "StorySans", sans-serif; font-size: 34px; color: #1f7a8c; margin-top: 4px; }
-    #dump-card2 {
-      position: absolute; left: 150px; top: 320px; width: 780px;
-      background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
-      text-align: center; padding: 16px 20px 20px;
-    }
-    #dump-han2 { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
-    #dump-py2 { font-family: "StorySans", sans-serif; font-size: 36px; color: #3a2416; margin-top: 6px; }
-    #dump-vi2 { font-family: "StorySans", sans-serif; font-size: 34px; color: #1f7a8c; margin-top: 4px; }
-    #dump-cap {
-      position: absolute; left: 150px; top: 1088px; width: 620px;
-      background: rgba(28, 18, 12, 0.78); color: #fff8ee; border-radius: 22px;
-      font-family: "StorySans", sans-serif; font-size: 32px; text-align: center; padding: 16px 22px;
-    }
-    #dump-cap2 {
-      position: absolute; left: 150px; top: 1088px; width: 620px;
-      background: rgba(28, 18, 12, 0.78); color: #fff8ee; border-radius: 22px;
-      font-family: "StorySans", sans-serif; font-size: 32px; text-align: center; padding: 16px 22px;
-    }
+    #dump-steam span { position: absolute; width: 14px; height: 28px; border-radius: 10px; background: rgba(255,255,255,0.75); }
+    
   </style>
   <div id="root" data-composition-id="dumplings" data-width="1080" data-height="1920">
-    <img id="dump-bg" src="assets/art/room.svg" alt="" />
-    <div id="dump-fu">
-      <div id="dump-paper"></div>
-      <div id="dump-char">福</div>
+    
+    <img class="bg" src="assets/art/room.svg" alt="" />
+    
+    <div class="fu" id="dumplings-fu" style="transform: rotate(180deg);">
+      <div class="fu-paper" id="dumplings-fu-paper" style="transform: rotate(45deg);"></div>
+      <div class="fu-char">福</div>
     </div>
-    <img id="dump-grandma" src="assets/art/grandma.svg" alt="" />
-    <img id="dump-minh" src="assets/art/minh.svg" alt="" />
+    
+    <div class="rig" id="dumplings-grandma">
+      <svg viewBox="0 0 280 520" aria-hidden="true">
+        <ellipse cx="140" cy="500" rx="70" ry="12" fill="#000" opacity="0.16"/>
+        <g id="dumplings-g-leg-l"><rect x="98" y="360" width="32" height="112" rx="14" fill="#2A2422"/><ellipse cx="114" cy="478" rx="26" ry="11" fill="#3D2A22"/></g>
+        <g id="dumplings-g-leg-r"><rect x="150" y="360" width="32" height="112" rx="14" fill="#2A2422"/><ellipse cx="166" cy="478" rx="26" ry="11" fill="#3D2A22"/></g>
+        <g id="dumplings-g-body">
+          <path d="M72 210 C72 186 92 170 140 170 C188 170 208 186 208 210 L222 362 C222 384 194 398 140 398 C86 398 58 384 58 362 Z" fill="#8E2438" stroke="#4A1520" stroke-width="5"/>
+          <path d="M140 176 L140 386" stroke="#6E1B2C" stroke-width="4"/>
+          <circle cx="140" cy="214" r="6" fill="#E8C36A"/>
+          <circle cx="140" cy="252" r="6" fill="#E8C36A"/>
+          <circle cx="140" cy="290" r="6" fill="#E8C36A"/>
+          <circle cx="140" cy="328" r="6" fill="#E8C36A"/>
+        </g>
+        <g id="dumplings-g-arm-l">
+          <path d="M78 224 C48 258 44 304 64 334" fill="none" stroke="#8E2438" stroke-width="26" stroke-linecap="round"/>
+          <circle cx="66" cy="340" r="15" fill="#F0C7A4" stroke="#4A1520" stroke-width="3"/>
+        </g>
+        <g id="dumplings-g-arm-r">
+          <path d="M202 224 C232 258 236 304 216 334" fill="none" stroke="#8E2438" stroke-width="26" stroke-linecap="round"/>
+          <circle cx="214" cy="340" r="15" fill="#F0C7A4" stroke="#4A1520" stroke-width="3"/>
+        </g>
+        <g id="dumplings-g-head">
+          <rect x="122" y="148" width="36" height="28" rx="10" fill="#F0C7A4"/>
+          <circle cx="140" cy="104" r="60" fill="#F0C7A4" stroke="#4A1520" stroke-width="5"/>
+          <path d="M82 100 C86 50 118 34 140 34 C164 34 196 52 198 100 C188 76 164 68 140 68 C116 68 94 78 82 100 Z" fill="#C9C4BE" stroke="#4A1520" stroke-width="4"/>
+          <circle cx="140" cy="36" r="22" fill="#C9C4BE" stroke="#4A1520" stroke-width="4"/>
+          <path d="M86 110 C76 132 82 154 96 162" fill="none" stroke="#C9C4BE" stroke-width="12" stroke-linecap="round"/>
+          <path d="M194 110 C204 132 198 154 184 162" fill="none" stroke="#C9C4BE" stroke-width="12" stroke-linecap="round"/>
+          <ellipse cx="118" cy="108" rx="7" ry="9" fill="#2A2422"/>
+          <ellipse cx="162" cy="108" rx="7" ry="9" fill="#2A2422"/>
+          <circle cx="120" cy="105" r="2.4" fill="#fff"/>
+          <circle cx="164" cy="105" r="2.4" fill="#fff"/>
+          <g id="dumplings-g-lids">
+            <rect x="108" y="98" width="20" height="16" rx="6" fill="#F0C7A4"/>
+            <rect x="152" y="98" width="20" height="16" rx="6" fill="#F0C7A4"/>
+          </g>
+          <path id="dumplings-g-smile" d="M128 132 Q140 142 152 132" fill="none" stroke="#8E2438" stroke-width="4" stroke-linecap="round"/>
+          <ellipse id="dumplings-g-talk" cx="140" cy="136" rx="8" ry="6" fill="#8E2438"/>
+          <ellipse cx="106" cy="124" rx="9" ry="5" fill="#E39A8A" opacity="0.7"/>
+          <ellipse cx="174" cy="124" rx="9" ry="5" fill="#E39A8A" opacity="0.7"/>
+        </g>
+      </svg>
+    </div>
+    
+    <div class="rig" id="dumplings-minh">
+      <svg viewBox="0 0 280 520" aria-hidden="true">
+        <ellipse cx="140" cy="500" rx="66" ry="12" fill="#000" opacity="0.16"/>
+        <g id="dumplings-m-leg-l"><rect x="100" y="358" width="30" height="114" rx="13" fill="#243656"/><ellipse cx="115" cy="478" rx="24" ry="10" fill="#6B4226"/></g>
+        <g id="dumplings-m-leg-r"><rect x="150" y="358" width="30" height="114" rx="13" fill="#243656"/><ellipse cx="165" cy="478" rx="24" ry="10" fill="#6B4226"/></g>
+        <g id="dumplings-m-body">
+          <path d="M76 216 C76 190 96 176 140 176 C184 176 204 190 204 216 L216 360 C216 380 190 392 140 392 C90 392 64 380 64 360 Z" fill="#1F7A8C" stroke="#123E48" stroke-width="5"/>
+          <path d="M140 182 L140 378" stroke="#176575" stroke-width="3"/>
+          <path d="M104 168 C118 192 162 192 176 168 C166 200 114 200 104 168 Z" fill="#F3E2C4" stroke="#123E48" stroke-width="3"/>
+          <path d="M132 192 L122 246" stroke="#F3E2C4" stroke-width="14" stroke-linecap="round"/>
+        </g>
+        <g id="dumplings-m-arm-l">
+          <path d="M80 228 C50 262 48 306 68 334" fill="none" stroke="#1F7A8C" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="70" cy="340" r="14" fill="#E8B892" stroke="#123E48" stroke-width="3"/>
+        </g>
+        <g id="dumplings-m-arm-r">
+          <path d="M200 228 C230 262 232 306 212 334" fill="none" stroke="#1F7A8C" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="210" cy="340" r="14" fill="#E8B892" stroke="#123E48" stroke-width="3"/>
+        </g>
+        <g id="dumplings-m-head">
+          <rect x="124" y="154" width="32" height="26" rx="10" fill="#E8B892"/>
+          <circle cx="140" cy="110" r="56" fill="#E8B892" stroke="#123E48" stroke-width="5"/>
+          <path d="M86 112 C90 58 116 44 140 44 C166 44 194 60 196 112 C184 84 164 76 140 76 C116 76 98 86 86 112 Z" fill="#1C1A19" stroke="#123E48" stroke-width="4"/>
+          <ellipse cx="120" cy="114" rx="7" ry="9" fill="#1C1A19"/>
+          <ellipse cx="160" cy="114" rx="7" ry="9" fill="#1C1A19"/>
+          <circle cx="122" cy="111" r="2.3" fill="#fff"/>
+          <circle cx="162" cy="111" r="2.3" fill="#fff"/>
+          <g id="dumplings-m-lids">
+            <rect x="110" y="104" width="20" height="16" rx="6" fill="#E8B892"/>
+            <rect x="150" y="104" width="20" height="16" rx="6" fill="#E8B892"/>
+          </g>
+          <path id="dumplings-m-smile" d="M128 138 Q140 148 152 138" fill="none" stroke="#8A4B3A" stroke-width="4" stroke-linecap="round"/>
+          <ellipse id="dumplings-m-talk" cx="140" cy="142" rx="8" ry="6" fill="#8A4B3A"/>
+          <ellipse cx="108" cy="130" rx="8" ry="5" fill="#E39A8A" opacity="0.65"/>
+          <ellipse cx="172" cy="130" rx="8" ry="5" fill="#E39A8A" opacity="0.65"/>
+        </g>
+      </svg>
+    </div>
     <div id="dump-steam" data-layout-ignore>
       <span id="dump-s1" style="left:10px;top:20px"></span>
       <span id="dump-s2" style="left:34px;top:8px"></span>
       <span id="dump-s3" style="left:56px;top:22px"></span>
     </div>
-    <div id="dump-card" class="clip" data-start="2.1" data-duration="2.3" data-track-index="1">
-      <div id="dump-han">饺子</div>
-      <div id="dump-py">jiǎozi</div>
-      <div id="dump-vi">sủi cảo</div>
+    <div class="card" id="dump-card">
+      <div class="han">饺子</div>
+      <div class="py">jiǎozi</div>
+      <div class="vi">sủi cảo</div>
     </div>
-    <div id="dump-cap" class="clip" data-start="2.15" data-duration="2.2" data-track-index="2">饺子 nghĩa là sủi cảo.</div>
-    <div id="dump-card2" class="clip" data-start="6.4" data-duration="2.5" data-track-index="1">
-      <div id="dump-han2">谢谢</div>
-      <div id="dump-py2">xièxie</div>
-      <div id="dump-vi2">cảm ơn</div>
+    <div class="cap" id="dump-cap">饺子 nghĩa là sủi cảo.</div>
+    <div class="card" id="dump-card2">
+      <div class="han">谢谢</div>
+      <div class="py">xièxie</div>
+      <div class="vi">cảm ơn</div>
     </div>
-    <div id="dump-cap2" class="clip" data-start="6.45" data-duration="2.4" data-track-index="2">谢谢 nghĩa là cảm ơn.</div>
+    <div class="cap" id="dump-cap2">谢谢 nghĩa là cảm ơn.</div>
+    
   </div>
   <script>
+    
+    function origins(p) {
+      const set = (id, vars) => { if (document.querySelector(id)) gsap.set(id, vars); };
+      set("#" + p + "-g-arm-l", { svgOrigin: "78 224" });
+      set("#" + p + "-g-arm-r", { svgOrigin: "202 224" });
+      set("#" + p + "-g-head", { svgOrigin: "140 160" });
+      set("#" + p + "-g-leg-l", { svgOrigin: "114 360" });
+      set("#" + p + "-g-leg-r", { svgOrigin: "166 360" });
+      set("#" + p + "-g-lids", { svgOrigin: "140 106", scaleY: 0 });
+      set("#" + p + "-g-talk", { opacity: 0 });
+      set("#" + p + "-m-arm-l", { svgOrigin: "80 228" });
+      set("#" + p + "-m-arm-r", { svgOrigin: "200 228" });
+      set("#" + p + "-m-head", { svgOrigin: "140 166" });
+      set("#" + p + "-m-leg-l", { svgOrigin: "115 358" });
+      set("#" + p + "-m-leg-r", { svgOrigin: "165 358" });
+      set("#" + p + "-m-lids", { svgOrigin: "140 112", scaleY: 0 });
+      set("#" + p + "-m-talk", { opacity: 0 });
+    }
+    function blink(tl, id, at) {
+      tl.fromTo(id, { scaleY: 0 }, { scaleY: 1, duration: 0.06, ease: "none", immediateRender: false }, at);
+      tl.to(id, { scaleY: 0, duration: 0.06, ease: "none" }, at + 0.08);
+    }
+    function talk(tl, smile, mouth, start, dur) {
+      tl.to(smile, { opacity: 0, duration: 0.08 }, start);
+      const beats = Math.max(2, Math.floor(dur / 0.16));
+      for (let i = 0; i < beats; i++) {
+        const t = start + i * 0.16;
+        tl.fromTo(mouth, { opacity: 0.15, scaleY: 0.4 }, { opacity: 1, scaleY: 1, duration: 0.07, ease: "none", immediateRender: false }, t);
+        tl.to(mouth, { opacity: 0.2, scaleY: 0.45, duration: 0.07, ease: "none" }, t + 0.08);
+      }
+      tl.to(mouth, { opacity: 0, duration: 0.08 }, start + dur);
+      tl.to(smile, { opacity: 1, duration: 0.1 }, start + dur);
+    }
+    function walkLegs(tl, p, who, start, cycles) {
+      const a = who === "g" ? "g" : "m";
+      for (let i = 0; i < cycles; i++) {
+        const t = start + i * 0.28;
+        tl.fromTo("#" + p + "-" + a + "-leg-l", { rotation: -10 }, { rotation: 12, duration: 0.14, ease: "sine.inOut", immediateRender: false }, t);
+        tl.fromTo("#" + p + "-" + a + "-leg-r", { rotation: 12 }, { rotation: -10, duration: 0.14, ease: "sine.inOut", immediateRender: false }, t);
+        tl.to("#" + p + "-" + a + "-leg-l", { rotation: -10, duration: 0.14, ease: "sine.inOut" }, t + 0.14);
+        tl.to("#" + p + "-" + a + "-leg-r", { rotation: 12, duration: 0.14, ease: "sine.inOut" }, t + 0.14);
+      }
+      tl.to(["#" + p + "-" + a + "-leg-l", "#" + p + "-" + a + "-leg-r"], { rotation: 0, duration: 0.12 }, start + cycles * 0.28);
+    }
+
+    
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#dump-s1", { y: 10, opacity: 0.2 }, { y: -24, opacity: 0.8, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 6 }, 0.1);
-    tl.fromTo("#dump-s2", { y: 8, opacity: 0.2 }, { y: -28, opacity: 0.85, duration: 1.3, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.3);
-    tl.fromTo("#dump-s3", { y: 12, opacity: 0.2 }, { y: -22, opacity: 0.75, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 6 }, 0.2);
-    tl.fromTo("#dump-card", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 2.1);
-    tl.fromTo("#dump-cap", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 2.15);
-    tl.to("#dump-card", { opacity: 0, duration: 0.18, ease: "power2.in" }, 4.2);
-    tl.to("#dump-cap", { opacity: 0, duration: 0.18, ease: "power2.in" }, 4.2);
-    tl.fromTo("#dump-card2", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 6.4);
-    tl.fromTo("#dump-cap2", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 6.45);
+    origins("dumplings");
+    gsap.set("#dumplings-fu-paper", { rotation: 45 });
+    gsap.set(["#dump-card2", "#dump-cap2"], { opacity: 0 });
+    talk(tl, "#dumplings-g-smile", "#dumplings-g-talk", 0.15, 1.7);
+    tl.fromTo("#dumplings-g-arm-r", { rotation: 0 }, { rotation: -50, duration: 0.35, ease: "power2.out" }, 0.2);
+    tl.fromTo("#dumplings-g-arm-l", { rotation: 0 }, { rotation: 35, duration: 0.35, ease: "power2.out" }, 0.28);
+    tl.fromTo("#dump-s1", { y: 8, opacity: 0.2 }, { y: -26, opacity: 0.85, duration: 1.1, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.1);
+    tl.fromTo("#dump-s2", { y: 6, opacity: 0.2 }, { y: -30, opacity: 0.9, duration: 1.2, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.25);
+    tl.fromTo("#dump-s3", { y: 10, opacity: 0.2 }, { y: -22, opacity: 0.8, duration: 1.0, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.18);
+    tl.fromTo("#dump-card", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.4)" }, 2.1);
+    tl.fromTo("#dump-cap", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 2.15);
+    tl.to("#dump-card", { opacity: 0, duration: 0.16 }, 4.2);
+    tl.to("#dump-cap", { opacity: 0, duration: 0.16 }, 4.2);
+    tl.fromTo("#dumplings-m-arm-r", { rotation: 0 }, { rotation: -80, duration: 0.35, ease: "power2.out" }, 4.4);
+    talk(tl, "#dumplings-m-smile", "#dumplings-m-talk", 4.4, 1.6);
+    tl.fromTo("#dumplings-m-head", { rotation: 0 }, { rotation: 6, duration: 0.25, yoyo: true, repeat: 1 }, 4.5);
+    blink(tl, "#dumplings-g-lids", 3.2);
+    blink(tl, "#dumplings-m-lids", 6.2);
+    tl.fromTo("#dump-card2", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.28, ease: "back.out(1.4)", immediateRender: false }, 6.4);
+    tl.fromTo("#dump-cap2", { opacity: 0 }, { opacity: 1, duration: 0.2, immediateRender: false }, 6.45);
     window.__timelines["dumplings"] = tl;
+    
   </script>
 </template>

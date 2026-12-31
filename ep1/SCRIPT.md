@@ -1,6 +1,6 @@
 # Tập 1 — Tết đầu tiên ở nhà bà
 
-Video dọc 9:16, bản cắt đầu dài khoảng 54 giây. Đây là một câu chuyện có vấn đề rồi có cách sửa. Không phải danh sách 12 từ. Dựng bằng HyperFrames: HTML cảnh, cùng một bộ hình nhân vật và căn phòng.
+Video dọc 9:16, bản dựng lại dài khoảng 54 giây. Đây là một câu chuyện có vấn đề rồi có cách sửa. Không phải danh sách 12 từ. Dựng bằng HyperFrames: Grandma và Minh là nhân vật 2D có khớp, chuyển động bằng GSAP, cùng một căn phòng. Phụ đề tiếng Việt nằm dưới chân nhân vật, không che mặt hay thân.
 
 Giải thích và lời dẫn bằng tiếng Việt. Hội thoại nói bằng tiếng Quan Thoại. Trên màn hình luôn có chữ Hán, pinyin và nghĩa tiếng Việt khi dạy một từ. Chữ Hán được gắn trong lúc dựng phim, không nhờ mô hình ảnh vẽ chữ.
 
@@ -109,6 +109,7 @@ Hình: Hai người đứng cạnh tờ 福 đã dán ngược. Máy lùi nhẹ.
 ## Quy tắc hình và chữ
 
 - Một bảng thiết kế, một căn phòng, một bộ áo. Cắt cảnh không được vẽ lại mặt.
+- Grandma và Minh có đầu, mắt, miệng, tay và chân riêng. Cảnh sau tiếp tục hành động của cảnh trước.
 - Mỗi lúc chỉ một thẻ từ. Pinyin và nghĩa tiếng Việt nằm dưới chữ Hán.
-- Phụ đề lời dẫn tiếng Việt ở dải dưới, không chồng lên thẻ từ.
+- Phụ đề lời dẫn tiếng Việt nằm dưới chân nhân vật, không che mặt, thân, hay thẻ từ.
 - Không nhạc hay hình lấy từ nguồn có bản quyền. Nếu có tiếng động, chỉ dùng âm gốc rất nhẹ.
