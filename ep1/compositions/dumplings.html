@@ -1,0 +1,83 @@
+<template>
+  <style>
+    @font-face { font-family: "StoryHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
+    @font-face { font-family: "StorySans"; src: url("assets/fonts/NotoSans-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #dump-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #dump-grandma { position: absolute; left: 70px; top: 700px; width: 330px; height: 623px; }
+    #dump-minh { position: absolute; left: 660px; top: 730px; width: 290px; height: 548px; }
+    #dump-fu { position: absolute; left: 450px; top: 610px; width: 180px; height: 180px; transform: rotate(180deg); }
+    #dump-paper { position: absolute; inset: 0; background: #c62828; border: 8px solid #e8c36a; transform: rotate(45deg); }
+    #dump-char {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-family: "StoryHan", sans-serif; font-size: 92px; color: #f6d98a;
+    }
+    #dump-steam { position: absolute; left: 600px; top: 1120px; width: 80px; height: 70px; }
+    #dump-steam span { position: absolute; width: 14px; height: 28px; border-radius: 10px; background: rgba(255,255,255,0.7); }
+    #dump-card {
+      position: absolute; left: 150px; top: 320px; width: 780px;
+      background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
+      text-align: center; padding: 16px 20px 20px;
+    }
+    #dump-han { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
+    #dump-py { font-family: "StorySans", sans-serif; font-size: 36px; color: #3a2416; margin-top: 6px; }
+    #dump-vi { font-family: "StorySans", sans-serif; font-size: 34px; color: #1f7a8c; margin-top: 4px; }
+    #dump-card2 {
+      position: absolute; left: 150px; top: 320px; width: 780px;
+      background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
+      text-align: center; padding: 16px 20px 20px;
+    }
+    #dump-han2 { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
+    #dump-py2 { font-family: "StorySans", sans-serif; font-size: 36px; color: #3a2416; margin-top: 6px; }
+    #dump-vi2 { font-family: "StorySans", sans-serif; font-size: 34px; color: #1f7a8c; margin-top: 4px; }
+    #dump-cap {
+      position: absolute; left: 150px; top: 1088px; width: 620px;
+      background: rgba(28, 18, 12, 0.78); color: #fff8ee; border-radius: 22px;
+      font-family: "StorySans", sans-serif; font-size: 32px; text-align: center; padding: 16px 22px;
+    }
+    #dump-cap2 {
+      position: absolute; left: 150px; top: 1088px; width: 620px;
+      background: rgba(28, 18, 12, 0.78); color: #fff8ee; border-radius: 22px;
+      font-family: "StorySans", sans-serif; font-size: 32px; text-align: center; padding: 16px 22px;
+    }
+  </style>
+  <div id="root" data-composition-id="dumplings" data-width="1080" data-height="1920">
+    <img id="dump-bg" src="assets/art/room.svg" alt="" />
+    <div id="dump-fu">
+      <div id="dump-paper"></div>
+      <div id="dump-char">福</div>
+    </div>
+    <img id="dump-grandma" src="assets/art/grandma.svg" alt="" />
+    <img id="dump-minh" src="assets/art/minh.svg" alt="" />
+    <div id="dump-steam" data-layout-ignore>
+      <span id="dump-s1" style="left:10px;top:20px"></span>
+      <span id="dump-s2" style="left:34px;top:8px"></span>
+      <span id="dump-s3" style="left:56px;top:22px"></span>
+    </div>
+    <div id="dump-card" class="clip" data-start="2.1" data-duration="2.3" data-track-index="1">
+      <div id="dump-han">饺子</div>
+      <div id="dump-py">jiǎozi</div>
+      <div id="dump-vi">sủi cảo</div>
+    </div>
+    <div id="dump-cap" class="clip" data-start="2.15" data-duration="2.2" data-track-index="2">饺子 nghĩa là sủi cảo.</div>
+    <div id="dump-card2" class="clip" data-start="6.4" data-duration="2.5" data-track-index="1">
+      <div id="dump-han2">谢谢</div>
+      <div id="dump-py2">xièxie</div>
+      <div id="dump-vi2">cảm ơn</div>
+    </div>
+    <div id="dump-cap2" class="clip" data-start="6.45" data-duration="2.4" data-track-index="2">谢谢 nghĩa là cảm ơn.</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#dump-s1", { y: 10, opacity: 0.2 }, { y: -24, opacity: 0.8, duration: 1.2, ease: "sine.inOut", yoyo: true, repeat: 6 }, 0.1);
+    tl.fromTo("#dump-s2", { y: 8, opacity: 0.2 }, { y: -28, opacity: 0.85, duration: 1.3, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.3);
+    tl.fromTo("#dump-s3", { y: 12, opacity: 0.2 }, { y: -22, opacity: 0.75, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 6 }, 0.2);
+    tl.fromTo("#dump-card", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 2.1);
+    tl.fromTo("#dump-cap", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 2.15);
+    tl.to("#dump-card", { opacity: 0, duration: 0.18, ease: "power2.in" }, 4.2);
+    tl.to("#dump-cap", { opacity: 0, duration: 0.18, ease: "power2.in" }, 4.2);
+    tl.fromTo("#dump-card2", { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(1.4)" }, 6.4);
+    tl.fromTo("#dump-cap2", { opacity: 0 }, { opacity: 1, duration: 0.22, ease: "power2.out" }, 6.45);
+    window.__timelines["dumplings"] = tl;
+  </script>
+</template>

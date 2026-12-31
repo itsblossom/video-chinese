@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 680" width="360" height="680">
+  <ellipse cx="180" cy="652" rx="92" ry="16" fill="#000" opacity="0.16"/>
+  <!-- legs -->
+  <rect x="128" y="470" width="42" height="150" rx="18" fill="#2A2422"/>
+  <rect x="190" y="470" width="42" height="150" rx="18" fill="#2A2422"/>
+  <ellipse cx="149" cy="628" rx="34" ry="14" fill="#3D2A22"/>
+  <ellipse cx="211" cy="628" rx="34" ry="14" fill="#3D2A22"/>
+  <!-- body -->
+  <path d="M92 268 C92 236 118 214 180 214 C242 214 268 236 268 268 L286 470 C286 498 250 516 180 516 C110 516 74 498 74 470 Z" fill="#8E2438" stroke="#4A1520" stroke-width="6"/>
+  <path d="M180 220 L180 500" stroke="#6E1B2C" stroke-width="5"/>
+  <circle cx="180" cy="268" r="8" fill="#E8C36A"/>
+  <circle cx="180" cy="318" r="8" fill="#E8C36A"/>
+  <circle cx="180" cy="368" r="8" fill="#E8C36A"/>
+  <circle cx="180" cy="418" r="8" fill="#E8C36A"/>
+  <!-- arms -->
+  <path d="M96 286 C58 330 52 390 78 430" fill="none" stroke="#8E2438" stroke-width="34" stroke-linecap="round"/>
+  <path d="M264 286 C302 330 308 390 282 430" fill="none" stroke="#8E2438" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="80" cy="438" r="20" fill="#F0C7A4" stroke="#4A1520" stroke-width="4"/>
+  <circle cx="280" cy="438" r="20" fill="#F0C7A4" stroke="#4A1520" stroke-width="4"/>
+  <!-- neck -->
+  <rect x="158" y="188" width="44" height="36" rx="12" fill="#F0C7A4"/>
+  <!-- head -->
+  <circle cx="180" cy="132" r="78" fill="#F0C7A4" stroke="#4A1520" stroke-width="6"/>
+  <!-- hair -->
+  <path d="M104 128 C108 62 150 42 180 42 C214 42 256 64 258 128 C246 96 214 86 180 86 C146 86 116 98 104 128 Z" fill="#C9C4BE" stroke="#4A1520" stroke-width="5"/>
+  <circle cx="180" cy="46" r="28" fill="#C9C4BE" stroke="#4A1520" stroke-width="5"/>
+  <path d="M108 140 C96 168 104 196 122 206" fill="none" stroke="#C9C4BE" stroke-width="16" stroke-linecap="round"/>
+  <path d="M252 140 C264 168 256 196 238 206" fill="none" stroke="#C9C4BE" stroke-width="16" stroke-linecap="round"/>
+  <!-- face -->
+  <ellipse cx="152" cy="136" rx="9" ry="12" fill="#2A2422"/>
+  <ellipse cx="208" cy="136" rx="9" ry="12" fill="#2A2422"/>
+  <circle cx="155" cy="132" r="3" fill="#fff"/>
+  <circle cx="211" cy="132" r="3" fill="#fff"/>
+  <path d="M146 118 Q152 112 160 118" fill="none" stroke="#8A7A72" stroke-width="3"/>
+  <path d="M200 118 Q208 112 216 118" fill="none" stroke="#8A7A72" stroke-width="3"/>
+  <path d="M168 168 Q180 180 192 168" fill="none" stroke="#8E2438" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="136" cy="158" rx="12" ry="7" fill="#E39A8A" opacity="0.7"/>
+  <ellipse cx="224" cy="158" rx="12" ry="7" fill="#E39A8A" opacity="0.7"/>
+</svg>

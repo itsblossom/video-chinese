@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#C9A06A"/>
+  <rect x="0" y="0" width="1080" height="1180" fill="#D7B07A"/>
+  <!-- beams -->
+  <rect x="0" y="0" width="1080" height="70" fill="#6B3E22"/>
+  <rect x="0" y="250" width="1080" height="28" fill="#7A4A28"/>
+  <rect x="70" y="70" width="28" height="1180" fill="#7A4A28"/>
+  <rect x="982" y="70" width="28" height="1180" fill="#7A4A28"/>
+  <!-- window -->
+  <rect x="620" y="320" width="340" height="420" rx="12" fill="#1B2A4A" stroke="#5A341C" stroke-width="16"/>
+  <rect x="780" y="320" width="16" height="420" fill="#5A341C"/>
+  <rect x="620" y="516" width="340" height="16" fill="#5A341C"/>
+  <circle cx="700" cy="390" r="3" fill="#F4E7C5"/>
+  <circle cx="860" cy="430" r="2.5" fill="#F4E7C5"/>
+  <circle cx="900" cy="370" r="2" fill="#F4E7C5"/>
+  <circle cx="740" cy="470" r="2" fill="#F4E7C5"/>
+  <path d="M640 700 L760 620 L900 700 Z" fill="#E8EEF5" opacity="0.85"/>
+  <!-- door -->
+  <rect x="90" y="340" width="250" height="620" rx="8" fill="#8A4E2A" stroke="#4A2814" stroke-width="10"/>
+  <rect x="118" y="380" width="194" height="250" rx="6" fill="#A86438"/>
+  <circle cx="300" cy="660" r="12" fill="#E8C36A"/>
+  <!-- lanterns -->
+  <line x1="250" y1="70" x2="250" y2="150" stroke="#5A341C" stroke-width="4"/>
+  <ellipse cx="250" cy="210" rx="46" ry="58" fill="#C62828" stroke="#7A1515" stroke-width="5"/>
+  <rect x="232" y="150" width="36" height="14" fill="#E8C36A"/>
+  <line x1="830" y1="70" x2="830" y2="150" stroke="#5A341C" stroke-width="4"/>
+  <ellipse cx="830" cy="210" rx="46" ry="58" fill="#C62828" stroke="#7A1515" stroke-width="5"/>
+  <rect x="812" y="150" width="36" height="14" fill="#E8C36A"/>
+  <!-- floor -->
+  <rect x="0" y="1180" width="1080" height="740" fill="#8C5A32"/>
+  <path d="M0 1180 H1080" stroke="#6B3E22" stroke-width="10"/>
+  <path d="M0 1320 H1080 M0 1480 H1080 M0 1640 H1080 M0 1800 H1080" stroke="#7A4A28" stroke-width="4" opacity="0.45"/>
+  <!-- table -->
+  <rect x="250" y="1288" width="580" height="36" rx="8" fill="#6B3E22"/>
+  <rect x="290" y="1324" width="28" height="150" fill="#5A341C"/>
+  <rect x="762" y="1324" width="28" height="150" fill="#5A341C"/>
+  <!-- oranges -->
+  <ellipse cx="430" cy="1270" rx="70" ry="22" fill="#C9A06A"/>
+  <circle cx="404" cy="1256" r="18" fill="#E07A2F"/>
+  <circle cx="436" cy="1250" r="18" fill="#E8893A"/>
+  <circle cx="466" cy="1258" r="17" fill="#D96A24"/>
+  <!-- steamer -->
+  <ellipse cx="640" cy="1268" rx="78" ry="20" fill="#C4A574"/>
+  <rect x="568" y="1210" width="144" height="58" rx="10" fill="#D8B888" stroke="#6B3E22" stroke-width="5"/>
+  <ellipse cx="640" cy="1210" rx="72" ry="16" fill="#E6CBA0" stroke="#6B3E22" stroke-width="5"/>
+</svg>

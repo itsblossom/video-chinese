@@ -1,0 +1,54 @@
+<template>
+  <style>
+    @font-face { font-family: "StoryHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
+    @font-face { font-family: "StorySans"; src: url("assets/fonts/NotoSans-Regular.ttf"); }
+    #root { position: absolute; inset: 0; overflow: hidden; background: #1b2a4a; }
+    #arrive-stage { position: absolute; inset: 0; }
+    #arrive-bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #arrive-minh { position: absolute; left: 620px; top: 860px; width: 300px; height: 566px; }
+    #arrive-title {
+      position: absolute; left: 150px; top: 300px; width: 700px;
+      color: #fff8ee; font-family: "StorySans", sans-serif; font-size: 46px; font-weight: 700;
+      text-align: center; line-height: 1.25;
+    }
+    #arrive-sub {
+      position: absolute; left: 160px; top: 470px; width: 760px;
+      color: #f3e2c4; font-family: "StorySans", sans-serif; font-size: 32px; text-align: center;
+    }
+    #arrive-cap {
+      position: absolute; left: 150px; top: 1088px; width: 620px;
+      background: rgba(28, 18, 12, 0.78); color: #fff8ee; border-radius: 22px;
+      font-family: "StorySans", sans-serif; font-size: 32px; line-height: 1.35;
+      text-align: center; padding: 16px 22px;
+    }
+    .flake { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #f7fbff; }
+  </style>
+  <div id="root" data-composition-id="arrive" data-width="1080" data-height="1920">
+    <div id="arrive-stage">
+      <img id="arrive-bg" src="assets/art/exterior.svg" alt="" />
+      <div id="arrive-snow" data-layout-ignore>
+        <div class="flake" id="arrive-f1" style="left:160px;top:180px"></div>
+        <div class="flake" id="arrive-f2" style="left:340px;top:260px"></div>
+        <div class="flake" id="arrive-f3" style="left:520px;top:140px"></div>
+        <div class="flake" id="arrive-f4" style="left:760px;top:220px"></div>
+        <div class="flake" id="arrive-f5" style="left:900px;top:300px"></div>
+      </div>
+      <img id="arrive-minh" src="assets/art/minh.svg" alt="" />
+      <div id="arrive-title" class="clip" data-start="0.15" data-duration="5.6" data-track-index="1">Tập 1 · Tết ở nhà bà</div>
+      <div id="arrive-sub" class="clip" data-start="0.4" data-duration="5.3" data-track-index="1">Một câu chuyện nhỏ để học tiếng Trung</div>
+      <div id="arrive-cap" class="clip" data-start="0.25" data-duration="5.4" data-track-index="2">Lần đầu đón Tết ở nhà bà. Bạn chưa biết chào thế nào.</div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#arrive-stage", { scale: 1.06, y: 20 }, { scale: 1, y: 0, duration: 5.6, ease: "power2.inOut" }, 0);
+    tl.fromTo("#arrive-minh", { x: 40, opacity: 0 }, { x: 0, opacity: 1, duration: 0.55, ease: "power3.out" }, 0.2);
+    tl.fromTo("#arrive-title", { opacity: 0, y: -16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power3.out" }, 0.15);
+    tl.fromTo("#arrive-sub", { opacity: 0 }, { opacity: 1, duration: 0.35, ease: "power2.out" }, 0.45);
+    tl.fromTo("#arrive-cap", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 0.25);
+    ["#arrive-f1", "#arrive-f2", "#arrive-f3", "#arrive-f4", "#arrive-f5"].forEach((id, i) => {
+      tl.fromTo(id, { y: 0, opacity: 0.9 }, { y: 420, opacity: 0.2, duration: 5.4, ease: "none" }, 0.1 * i);
+    });
+    window.__timelines["arrive"] = tl;
+  </script>
+</template>
