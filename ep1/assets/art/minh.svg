@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 680" width="360" height="680">
+  <ellipse cx="180" cy="652" rx="88" ry="16" fill="#000" opacity="0.16"/>
+  <!-- legs -->
+  <rect x="130" y="468" width="40" height="152" rx="16" fill="#243656"/>
+  <rect x="190" y="468" width="40" height="152" rx="16" fill="#243656"/>
+  <ellipse cx="150" cy="628" rx="32" ry="13" fill="#6B4226"/>
+  <ellipse cx="210" cy="628" rx="32" ry="13" fill="#6B4226"/>
+  <!-- body -->
+  <path d="M98 276 C98 242 124 222 180 222 C236 222 262 242 262 276 L278 468 C278 494 244 510 180 510 C116 510 82 494 82 468 Z" fill="#1F7A8C" stroke="#123E48" stroke-width="6"/>
+  <path d="M180 228 L180 492" stroke="#176575" stroke-width="4"/>
+  <!-- scarf -->
+  <path d="M132 214 C150 246 210 246 228 214 C214 258 146 258 132 214 Z" fill="#F3E2C4" stroke="#123E48" stroke-width="4"/>
+  <path d="M168 246 L156 318" stroke="#F3E2C4" stroke-width="18" stroke-linecap="round"/>
+  <!-- arms -->
+  <path d="M102 292 C64 336 60 392 86 428" fill="none" stroke="#1F7A8C" stroke-width="32" stroke-linecap="round"/>
+  <path d="M258 292 C296 336 300 392 274 428" fill="none" stroke="#1F7A8C" stroke-width="32" stroke-linecap="round"/>
+  <circle cx="88" cy="436" r="19" fill="#E8B892" stroke="#123E48" stroke-width="4"/>
+  <circle cx="272" cy="436" r="19" fill="#E8B892" stroke="#123E48" stroke-width="4"/>
+  <!-- neck -->
+  <rect x="160" y="196" width="40" height="34" rx="12" fill="#E8B892"/>
+  <!-- head -->
+  <circle cx="180" cy="138" r="74" fill="#E8B892" stroke="#123E48" stroke-width="6"/>
+  <!-- hair -->
+  <path d="M108 140 C112 70 148 52 180 52 C216 52 252 72 254 140 C240 104 214 92 180 92 C148 92 122 106 108 140 Z" fill="#1C1A19" stroke="#123E48" stroke-width="5"/>
+  <path d="M112 128 C104 156 110 176 124 184" fill="#1C1A19"/>
+  <path d="M248 128 C256 156 250 176 236 184" fill="#1C1A19"/>
+  <!-- face -->
+  <ellipse cx="154" cy="142" rx="9" ry="12" fill="#1C1A19"/>
+  <ellipse cx="206" cy="142" rx="9" ry="12" fill="#1C1A19"/>
+  <circle cx="157" cy="138" r="3" fill="#fff"/>
+  <circle cx="209" cy="138" r="3" fill="#fff"/>
+  <path d="M168 174 Q180 184 192 174" fill="none" stroke="#8A4B3A" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="138" cy="162" rx="11" ry="6" fill="#E39A8A" opacity="0.65"/>
+  <ellipse cx="222" cy="162" rx="11" ry="6" fill="#E39A8A" opacity="0.65"/>
+</svg>

@@ -1,0 +1,171 @@
+<template>
+  <style>
+    
+    @font-face { font-family: "StoryHan"; src: url("assets/fonts/NotoSansSC-Bold.otf"); font-weight: 700; }
+    @font-face { font-family: "StorySans"; src: url("assets/fonts/NotoSans-Regular.ttf"); }
+
+    
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .bg { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    .rig { position: absolute; width: 280px; height: 520px; }
+    .rig svg { width: 100%; height: 100%; overflow: visible; display: block; }
+    .card {
+      position: absolute; left: 150px; top: 300px; width: 780px;
+      background: #fff8ee; border: 5px solid #8e2438; border-radius: 28px;
+      text-align: center; padding: 16px 20px 18px;
+    }
+    .han { font-family: "StoryHan", sans-serif; font-size: 84px; color: #8e2438; line-height: 1; }
+    .py { font-family: "StorySans", sans-serif; font-size: 34px; color: #3a2416; margin-top: 6px; }
+    .vi { font-family: "StorySans", sans-serif; font-size: 32px; color: #1f7a8c; margin-top: 4px; }
+    .cap {
+      position: absolute; left: 140px; top: 1508px; width: 800px;
+      background: rgba(28, 18, 12, 0.82); color: #fff8ee; border-radius: 22px;
+      font-family: "StorySans", sans-serif; font-size: 30px; line-height: 1.35;
+      text-align: center; padding: 14px 20px;
+    }
+    .fu { position: absolute; left: 450px; top: 620px; width: 170px; height: 170px; }
+    .fu-paper { position: absolute; inset: 0; background: #c62828; border: 8px solid #e8c36a; }
+    .fu-char {
+      position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+      font-family: "StoryHan", sans-serif; font-size: 86px; color: #f6d98a;
+    }
+
+    
+    #root { background: #1b2a4a; }
+    #arrive-stage { position: absolute; inset: 0; }
+    #arrive-minh { left: 700px; top: 860px; }
+    #arrive-title {
+      position: absolute; left: 140px; top: 300px; width: 800px;
+      color: #fff8ee; font-family: "StorySans", sans-serif; font-size: 46px; font-weight: 700;
+      text-align: center;
+    }
+    #arrive-sub {
+      position: absolute; left: 160px; top: 370px; width: 760px;
+      color: #f3e2c4; font-family: "StorySans", sans-serif; font-size: 30px; text-align: center;
+    }
+    .flake { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #f7fbff; }
+    
+  </style>
+  <div id="root" data-composition-id="arrive" data-width="1080" data-height="1920">
+    
+    <div id="arrive-stage">
+      <img class="bg" src="assets/art/exterior.svg" alt="" />
+      <div id="arrive-snow" data-layout-ignore>
+        <div class="flake" id="arrive-f1" style="left:160px;top:180px"></div>
+        <div class="flake" id="arrive-f2" style="left:340px;top:260px"></div>
+        <div class="flake" id="arrive-f3" style="left:520px;top:140px"></div>
+        <div class="flake" id="arrive-f4" style="left:760px;top:220px"></div>
+        <div class="flake" id="arrive-f5" style="left:900px;top:300px"></div>
+      </div>
+      
+    <div class="rig" id="arrive-minh">
+      <svg viewBox="0 0 280 520" aria-hidden="true">
+        <ellipse cx="140" cy="500" rx="66" ry="12" fill="#000" opacity="0.16"/>
+        <g id="arrive-m-leg-l"><rect x="100" y="358" width="30" height="114" rx="13" fill="#243656"/><ellipse cx="115" cy="478" rx="24" ry="10" fill="#6B4226"/></g>
+        <g id="arrive-m-leg-r"><rect x="150" y="358" width="30" height="114" rx="13" fill="#243656"/><ellipse cx="165" cy="478" rx="24" ry="10" fill="#6B4226"/></g>
+        <g id="arrive-m-body">
+          <path d="M76 216 C76 190 96 176 140 176 C184 176 204 190 204 216 L216 360 C216 380 190 392 140 392 C90 392 64 380 64 360 Z" fill="#1F7A8C" stroke="#123E48" stroke-width="5"/>
+          <path d="M140 182 L140 378" stroke="#176575" stroke-width="3"/>
+          <path d="M104 168 C118 192 162 192 176 168 C166 200 114 200 104 168 Z" fill="#F3E2C4" stroke="#123E48" stroke-width="3"/>
+          <path d="M132 192 L122 246" stroke="#F3E2C4" stroke-width="14" stroke-linecap="round"/>
+        </g>
+        <g id="arrive-m-arm-l">
+          <path d="M80 228 C50 262 48 306 68 334" fill="none" stroke="#1F7A8C" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="70" cy="340" r="14" fill="#E8B892" stroke="#123E48" stroke-width="3"/>
+        </g>
+        <g id="arrive-m-arm-r">
+          <path d="M200 228 C230 262 232 306 212 334" fill="none" stroke="#1F7A8C" stroke-width="24" stroke-linecap="round"/>
+          <circle cx="210" cy="340" r="14" fill="#E8B892" stroke="#123E48" stroke-width="3"/>
+        </g>
+        <g id="arrive-m-head">
+          <rect x="124" y="154" width="32" height="26" rx="10" fill="#E8B892"/>
+          <circle cx="140" cy="110" r="56" fill="#E8B892" stroke="#123E48" stroke-width="5"/>
+          <path d="M86 112 C90 58 116 44 140 44 C166 44 194 60 196 112 C184 84 164 76 140 76 C116 76 98 86 86 112 Z" fill="#1C1A19" stroke="#123E48" stroke-width="4"/>
+          <ellipse cx="120" cy="114" rx="7" ry="9" fill="#1C1A19"/>
+          <ellipse cx="160" cy="114" rx="7" ry="9" fill="#1C1A19"/>
+          <circle cx="122" cy="111" r="2.3" fill="#fff"/>
+          <circle cx="162" cy="111" r="2.3" fill="#fff"/>
+          <g id="arrive-m-lids">
+            <rect x="110" y="104" width="20" height="16" rx="6" fill="#E8B892"/>
+            <rect x="150" y="104" width="20" height="16" rx="6" fill="#E8B892"/>
+          </g>
+          <path id="arrive-m-smile" d="M128 138 Q140 148 152 138" fill="none" stroke="#8A4B3A" stroke-width="4" stroke-linecap="round"/>
+          <ellipse id="arrive-m-talk" cx="140" cy="142" rx="8" ry="6" fill="#8A4B3A"/>
+          <ellipse cx="108" cy="130" rx="8" ry="5" fill="#E39A8A" opacity="0.65"/>
+          <ellipse cx="172" cy="130" rx="8" ry="5" fill="#E39A8A" opacity="0.65"/>
+        </g>
+      </svg>
+    </div>
+      <div id="arrive-title" class="clip" data-start="0.15" data-duration="5.6" data-track-index="1">Tập 1 · Tết ở nhà bà</div>
+      <div id="arrive-sub" class="clip" data-start="0.4" data-duration="5.3" data-track-index="1">Một câu chuyện nhỏ để học tiếng Trung</div>
+      <div class="cap" id="arrive-cap" data-layout-allow-caption-zone>Lần đầu đón Tết ở nhà bà. Bạn chưa biết chào thế nào.</div>
+    </div>
+    
+  </div>
+  <script>
+    
+    function origins(p) {
+      const set = (id, vars) => { if (document.querySelector(id)) gsap.set(id, vars); };
+      set("#" + p + "-g-arm-l", { svgOrigin: "78 224" });
+      set("#" + p + "-g-arm-r", { svgOrigin: "202 224" });
+      set("#" + p + "-g-head", { svgOrigin: "140 160" });
+      set("#" + p + "-g-leg-l", { svgOrigin: "114 360" });
+      set("#" + p + "-g-leg-r", { svgOrigin: "166 360" });
+      set("#" + p + "-g-lids", { svgOrigin: "140 106", scaleY: 0 });
+      set("#" + p + "-g-talk", { opacity: 0 });
+      set("#" + p + "-m-arm-l", { svgOrigin: "80 228" });
+      set("#" + p + "-m-arm-r", { svgOrigin: "200 228" });
+      set("#" + p + "-m-head", { svgOrigin: "140 166" });
+      set("#" + p + "-m-leg-l", { svgOrigin: "115 358" });
+      set("#" + p + "-m-leg-r", { svgOrigin: "165 358" });
+      set("#" + p + "-m-lids", { svgOrigin: "140 112", scaleY: 0 });
+      set("#" + p + "-m-talk", { opacity: 0 });
+    }
+    function blink(tl, id, at) {
+      tl.fromTo(id, { scaleY: 0 }, { scaleY: 1, duration: 0.06, ease: "none", immediateRender: false }, at);
+      tl.to(id, { scaleY: 0, duration: 0.06, ease: "none" }, at + 0.08);
+    }
+    function talk(tl, smile, mouth, start, dur) {
+      tl.to(smile, { opacity: 0, duration: 0.08 }, start);
+      const beats = Math.max(2, Math.floor(dur / 0.16));
+      for (let i = 0; i < beats; i++) {
+        const t = start + i * 0.16;
+        tl.fromTo(mouth, { opacity: 0.15, scaleY: 0.4 }, { opacity: 1, scaleY: 1, duration: 0.07, ease: "none", immediateRender: false }, t);
+        tl.to(mouth, { opacity: 0.2, scaleY: 0.45, duration: 0.07, ease: "none" }, t + 0.08);
+      }
+      tl.to(mouth, { opacity: 0, duration: 0.08 }, start + dur);
+      tl.to(smile, { opacity: 1, duration: 0.1 }, start + dur);
+    }
+    function walkLegs(tl, p, who, start, cycles) {
+      const a = who === "g" ? "g" : "m";
+      for (let i = 0; i < cycles; i++) {
+        const t = start + i * 0.28;
+        tl.fromTo("#" + p + "-" + a + "-leg-l", { rotation: -10 }, { rotation: 12, duration: 0.14, ease: "sine.inOut", immediateRender: false }, t);
+        tl.fromTo("#" + p + "-" + a + "-leg-r", { rotation: 12 }, { rotation: -10, duration: 0.14, ease: "sine.inOut", immediateRender: false }, t);
+        tl.to("#" + p + "-" + a + "-leg-l", { rotation: -10, duration: 0.14, ease: "sine.inOut" }, t + 0.14);
+        tl.to("#" + p + "-" + a + "-leg-r", { rotation: 12, duration: 0.14, ease: "sine.inOut" }, t + 0.14);
+      }
+      tl.to(["#" + p + "-" + a + "-leg-l", "#" + p + "-" + a + "-leg-r"], { rotation: 0, duration: 0.12 }, start + cycles * 0.28);
+    }
+
+    
+    const tl = gsap.timeline({ paused: true });
+    origins("arrive");
+    tl.fromTo("#arrive-stage", { scale: 1.05 }, { scale: 1, duration: 5.6, ease: "power2.inOut" }, 0);
+    tl.fromTo("#arrive-minh", { x: 80 }, { x: -40, duration: 2.2, ease: "power1.inOut" }, 0.3);
+    walkLegs(tl, "arrive", "m", 0.3, 7);
+    tl.fromTo("#arrive-m-arm-l", { rotation: 8 }, { rotation: -16, duration: 0.28, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.3);
+    tl.fromTo("#arrive-m-arm-r", { rotation: -8 }, { rotation: 16, duration: 0.28, yoyo: true, repeat: 6, ease: "sine.inOut" }, 0.3);
+    tl.fromTo("#arrive-m-head", { rotation: 0 }, { rotation: -8, duration: 0.4, ease: "power2.out" }, 2.6);
+    blink(tl, "#arrive-m-lids", 1.4);
+    blink(tl, "#arrive-m-lids", 3.6);
+    tl.fromTo("#arrive-title", { opacity: 0, y: -12 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 0.15);
+    tl.fromTo("#arrive-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.4);
+    tl.fromTo("#arrive-cap", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.25);
+    ["#arrive-f1","#arrive-f2","#arrive-f3","#arrive-f4","#arrive-f5"].forEach((id, i) => {
+      tl.fromTo(id, { y: 0, opacity: 0.9 }, { y: 520, opacity: 0.15, duration: 5.4, ease: "none" }, 0.08 * i);
+    });
+    window.__timelines["arrive"] = tl;
+    
+  </script>
+</template>

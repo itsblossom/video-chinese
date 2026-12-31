@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "StoryHan";
+        src: url("assets/fonts/NotoSansSC-Bold.otf");
+        font-weight: 700;
+      }
+      @font-face {
+        font-family: "StorySans";
+        src: url("assets/fonts/NotoSans-Regular.ttf");
+        font-weight: 400;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: #1b2a4a;
+      }
+      #root {
+        position: relative;
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="54.2"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div id="arrive" data-composition-id="arrive" data-composition-src="compositions/arrive.html" data-start="0" data-duration="6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="greet" data-composition-id="greet" data-composition-src="compositions/greet.html" data-start="6" data-duration="5.4" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="reply" data-composition-id="reply" data-composition-src="compositions/reply.html" data-start="11.4" data-duration="5.4" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="hang" data-composition-id="hang" data-composition-src="compositions/hang.html" data-start="16.8" data-duration="5.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="explain" data-composition-id="explain" data-composition-src="compositions/explain.html" data-start="22.4" data-duration="7.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="flip" data-composition-id="flip" data-composition-src="compositions/flip.html" data-start="30" data-duration="7.4" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="dumplings" data-composition-id="dumplings" data-composition-src="compositions/dumplings.html" data-start="37.4" data-duration="9.2" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="newyear" data-composition-id="newyear" data-composition-src="compositions/newyear.html" data-start="46.6" data-duration="7.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+
+      <audio id="n1" class="clip" src="assets/audio/n1_vi.mp3" data-start="0.25" data-duration="5.14" data-track-index="2" data-volume="1"></audio>
+      <audio id="g1" class="clip" src="assets/audio/g1_zh.mp3" data-start="6.15" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="n2" class="clip" src="assets/audio/n2_vi.mp3" data-start="8.15" data-duration="2.09" data-track-index="2" data-volume="1"></audio>
+      <audio id="l1" class="clip" src="assets/audio/l1_zh.mp3" data-start="11.55" data-duration="2.36" data-track-index="2" data-volume="1"></audio>
+      <audio id="n3" class="clip" src="assets/audio/n3_vi.mp3" data-start="14.05" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="n4" class="clip" src="assets/audio/n4_vi.mp3" data-start="17.05" data-duration="4.68" data-track-index="2" data-volume="1"></audio>
+      <audio id="g2" class="clip" src="assets/audio/g2_zh.mp3" data-start="22.55" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="n5" class="clip" src="assets/audio/n5_vi.mp3" data-start="24.55" data-duration="4.80" data-track-index="2" data-volume="1"></audio>
+      <audio id="n6" class="clip" src="assets/audio/n6_vi.mp3" data-start="30.2" data-duration="4.64" data-track-index="2" data-volume="1"></audio>
+      <audio id="g3" class="clip" src="assets/audio/g3_zh.mp3" data-start="35.0" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="g4" class="clip" src="assets/audio/g4_zh.mp3" data-start="37.55" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="n7" class="clip" src="assets/audio/n7_vi.mp3" data-start="39.55" data-duration="2.09" data-track-index="2" data-volume="1"></audio>
+      <audio id="l2" class="clip" src="assets/audio/l2_zh.mp3" data-start="41.8" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="n8" class="clip" src="assets/audio/n8_vi.mp3" data-start="43.85" data-duration="2.04" data-track-index="2" data-volume="1"></audio>
+      <audio id="g5" class="clip" src="assets/audio/g5_zh.mp3" data-start="46.8" data-duration="1.88" data-track-index="2" data-volume="1"></audio>
+      <audio id="l3" class="clip" src="assets/audio/l3_zh.mp3" data-start="48.8" data-duration="1.95" data-track-index="2" data-volume="1"></audio>
+      <audio id="n9" class="clip" src="assets/audio/n9_vi.mp3" data-start="50.9" data-duration="2.50" data-track-index="2" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

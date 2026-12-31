@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#1B2A4A"/>
+  <circle cx="820" cy="220" r="54" fill="#F4E7C5"/>
+  <circle cx="180" cy="160" r="3" fill="#F4E7C5"/>
+  <circle cx="320" cy="240" r="2" fill="#F4E7C5"/>
+  <circle cx="500" cy="140" r="2.5" fill="#F4E7C5"/>
+  <circle cx="940" cy="300" r="2" fill="#F4E7C5"/>
+  <!-- house -->
+  <rect x="140" y="520" width="800" height="900" fill="#8A4E2A"/>
+  <path d="M80 540 L540 280 L1000 540 Z" fill="#6B3E22"/>
+  <rect x="390" y="760" width="300" height="660" fill="#5A341C"/>
+  <rect x="420" y="800" width="240" height="280" fill="#A86438"/>
+  <circle cx="620" cy="1100" r="14" fill="#E8C36A"/>
+  <!-- lanterns -->
+  <line x1="300" y1="540" x2="300" y2="620" stroke="#3A2416" stroke-width="4"/>
+  <ellipse cx="300" cy="680" rx="42" ry="54" fill="#C62828"/>
+  <line x1="780" y1="540" x2="780" y2="620" stroke="#3A2416" stroke-width="4"/>
+  <ellipse cx="780" cy="680" rx="42" ry="54" fill="#C62828"/>
+  <!-- snow ground -->
+  <rect x="0" y="1420" width="1080" height="500" fill="#E8EEF5"/>
+  <ellipse cx="540" cy="1420" rx="620" ry="40" fill="#F7FBFF"/>
+</svg>
